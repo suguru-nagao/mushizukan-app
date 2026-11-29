@@ -1,176 +1,7 @@
 {
-  "generated_at": "2026-11-28T12:01:24.750297+09:00",
-  "count": 27,
+  "generated_at": "2026-11-29T10:47:22.966944+09:00",
+  "count": 21,
   "events": [
-    {
-      "id": "d1180c16260fad35",
-      "title": "九州鉄道記念館 秋のファミリーフェスタ",
-      "date": "2026-11-28",
-      "location": "",
-      "description": "九州鉄道記念館は、同館で「秋のファミリーフェスタ2026」を開催。開催日時は、2026年11月28日（土）9:00～17:00。運転シミュレーター、車掌、保線作業などの体験、アルミカート乗車体験（有料）、キハ200系「くまもんアドベンチャー",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jrkyushu.co.jp/byarea/fukuoka_saga/info/__icsFiles/afieldfile/2026/10/29/20261029_autumn_family_festa_2026_2.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750209+09:00"
-    },
-    {
-      "id": "029949f797558ca6",
-      "title": "幕張車両ベース リニューアルカラーE233系 お披露目撮影会",
-      "date": "2026-11-28",
-      "location": "",
-      "description": "JR東日本は、事前申込制イベント「幕張車両ベース リニューアルカラーE233系お披露目撮影会」を開催。開催日時は、日中枠が2026年11月28日（土）、29日（日）の各日12:30～14:00、14:30～16:00および29日10:00～",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://event.jreast.co.jp/activity/detail/a131/a131-005",
-      "fetched_at": "2026-11-28T12:01:24.750218+09:00"
-    },
-    {
-      "id": "cc5b78514132f6e1",
-      "title": "武蔵野総合訓練センター ふるさと納税 鉄道体験イベント",
-      "date": "2026-11-28",
-      "location": "武蔵野総合訓練センター",
-      "description": "JR東日本武蔵野事業本部は、東村山市のふるさと納税返礼品として、「東村山市プレミアム鉄道体験 鉄道訓練センターを少人数で味わうプライベートツアー」を開催。開催日は2026年11月28日（土）で、9:45～12:00、13:45～16:00の",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/hachioji_j/20261104_h01.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750222+09:00"
-    },
-    {
-      "id": "814b58e5b2acf757",
-      "title": "えちごトキめき鉄道など TOKIトレイン 直江津～福井間 直通ツアー",
-      "date": "2026-11-28",
-      "location": "",
-      "description": "えちごトキめき鉄道、あいの風とやま鉄道、IRいしかわ鉄道、ハピラインふくいは、ツアー企画別企画「TOKIトレインで行く旧北陸本線の旅」を開催。413・455系「TOKIトレイン」による団体臨時列車の乗車ツアー。開催日は、2026年11月28",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.echigo-tokimeki.co.jp/information/detail?id=2683",
-      "fetched_at": "2026-11-28T12:01:24.750225+09:00"
-    },
-    {
-      "id": "cace20401b6fb68f",
-      "title": "万博鉄道まつり2026 with 観光EXPO",
-      "date": "2026-11-28",
-      "location": "大阪府",
-      "description": "大阪モノレール、大阪モノレールサービス、大阪府、吹田市は、「万博鉄道まつり2026 with 観光EXPO」を開催。開催日時は、2026年11月28日（土）、29日（日）の各日9:30～16:00。開催場所は、日本万国博覧会記念公園内「東の",
-      "prefecture": "大阪府",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "http://www.osaka-monorail.co.jp/info/detail/877",
-      "fetched_at": "2026-11-28T12:01:24.750229+09:00"
-    },
-    {
-      "id": "31d05fc7cb24074a",
-      "title": "鹿島サッカースタジアム駅 直通臨時列車ツアー",
-      "date": "2026-11-28",
-      "location": "島サッカースタジアム駅",
-      "description": "JR東日本びゅうツーリズム＆セールスは、団体臨時列車「鹿島アントラーズ サポーターズトレイン Football Dream号」の乗車ツアーを開催。団体臨時列車の運転日は、2026年11月28日（土）。運転区間は、両国（11:41発）～鹿島サ",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://media.jreast.co.jp/articles/6844",
-      "fetched_at": "2026-11-28T12:01:24.750232+09:00"
-    },
-    {
-      "id": "717fe584ece6f9dd",
-      "title": "大阪モノレール 万博鉄道まつり2026 with観光EXPO 開催記念乗車券 発売",
-      "date": "2026-11-28",
-      "location": "",
-      "description": "大阪モノレールは、「万博鉄道まつり2026 with観光EXPO 大阪モノレール記念乗車券」を発売。乗車券4枚と台紙のセットで、発売額は1,000円。発売日は、2026年11月28日（土）、29日（日）。発売箇所は、日本万国博覧会記念公園で",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "http://www.osaka-monorail.co.jp/info/detail/956",
-      "fetched_at": "2026-11-28T12:01:24.750235+09:00"
-    },
-    {
-      "id": "5609c391dc03c026",
-      "title": "電鉄文化保存会・首都圏電車区 保存車両見学ツアー",
-      "date": "2026-11-28",
-      "location": "",
-      "description": "JR東日本びゅうツーリズム・セールスは、電鉄文化保存会、首都圏電車区の保存車両見学ツアーを開催。旅行日は、2026年11月28日（土）の日帰り。浅草駅発、品川駅着で、浅草→赤城間、土浦→品川間は特急列車、赤城→大胡間は上毛電気鉄道、大胡→土",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jrview-travel.com/reserve/travelItem/detail?courseNo=26B0204",
-      "fetched_at": "2026-11-28T12:01:24.750242+09:00"
-    },
-    {
-      "id": "1e6b394edf877465",
-      "title": "ヌマジ交通ミュージアム ボンネットバス 展示・乗車会イベント",
-      "date": "2026-11-28",
-      "location": "",
-      "description": "ヌマジ交通ミュージアムは、福山自動車時計博物館の動態保存車両、1961年式の日野ボンネットバス（BH15形）の展示イベントを開催。開催日は、2026年11月28日（土）。屋外広場にて、13:00～15:00に車内を公開。また、10:30～1",
-      "prefecture": "",
-      "city": "",
-      "themeId": "creature",
-      "source": "鉄道コム",
-      "url": "https://www.vehicle.city.hiroshima.jp/event/detail?id=51430",
-      "fetched_at": "2026-11-28T12:01:24.750245+09:00"
-    },
-    {
-      "id": "605929a7113b6bc1",
-      "title": "白山総合車両所 一般公開イベント",
-      "date": "2026-11-28",
-      "location": "白山総合車両所",
-      "description": "JR西日本は、事前申込制企画として、白山総合車両所の一般公開イベントを開催。開催日時は、2026年11月28日（土）10:00～16:00。参加無料。新幹線の部品展示、新幹線との記念撮影コーナー設置、新幹線との綱引き、スタンプラリー、仕事紹",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.westjr.co.jp/press/article/2026/09/29/items/260929_00_press_hakusansougousyaryousyo.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750248+09:00"
-    },
-    {
-      "id": "e72e74efda2593f8",
-      "title": "小田急 大野総合車両所 見学・体験ツアー",
-      "date": "2026-11-28",
-      "location": "大野総合車両所",
-      "description": "小田急電鉄は、ツアー企画「小田急電鉄大野総合車両所見学と車両部品販売会」を開催。開催日は、2026年11月28日（土）。集合場所（時間）は、東林間駅東口広場（8:40）。徒歩で大野総合車両所に移動し、第1・第2工場の見学、1000形保存車両",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.odakyu-travel.co.jp/special/oer/oono_202611.html",
-      "fetched_at": "2026-11-28T12:01:24.750251+09:00"
-    },
-    {
-      "id": "49098dafd4750b80",
-      "title": "富士山麓電気鉄道 富士急電車まつり2026",
-      "date": "2026-11-28",
-      "location": "",
-      "description": "富士山麓電気鉄道は、「富士急電車まつり2026」を開催。開催日時は、2026年11月28日（土）10:00～16:00。河口湖駅にて、「フジサン特急」洗車機体験（13:30～）など、富士山駅・電車修理工場にて、グッズ・駅弁販売、ワークショッ",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.fujikyu-railway.jp/news/info.php?no=1225",
-      "fetched_at": "2026-11-28T12:01:24.750253+09:00"
-    },
-    {
-      "id": "b10f26c6300b89fd",
-      "title": "富士山麓電気鉄道 茅原実里さんコラボ 電車まつり記念フリーきっぷ 発売",
-      "date": "2026-11-28",
-      "location": "",
-      "description": "富士山麓電気鉄道は、「富士急電車まつり2026」の開催を記念して、富士急行線公式アンバサダー・茅原実里さんとのコラボ記念硬券1日フリーきっぷを発売。2026年11月28日（土）に限り、富士急行線全線が1日乗り放題。デザインは当日発表。発売額",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.fujikyu-railway.jp/event/info.php?no=1246",
-      "fetched_at": "2026-11-28T12:01:24.750256+09:00"
-    },
     {
       "id": "3bc2636cc98514a2",
       "title": "神戸新交通 ポートライナーフェスティバル2026",
@@ -182,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.knt-liner.co.jp/xn05/wp-content/uploads/2026/10/7e32e5831e9efbfd2c1d83cce0714b99.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750258+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966875+09:00"
     },
     {
       "id": "106342f1101901af",
@@ -195,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://files.microcms-assets.io/assets/f76cb3f097104533921f6d6262a336ee/5c7c3434e3fa45bd90d7a0f5455106db/oshirase_261116-1129.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750260+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966884+09:00"
     },
     {
       "id": "d41fefd4d213a78a",
@@ -208,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://media.jreast.co.jp/articles/6927",
-      "fetched_at": "2026-11-28T12:01:24.750262+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966889+09:00"
     },
     {
       "id": "02d58e6eefe93c4b",
@@ -221,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/info/2026/yokohama_j/20261120_y01.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750265+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966892+09:00"
     },
     {
       "id": "d11cb1495e0b6a50",
@@ -234,7 +65,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jrkyushu.co.jp/byarea/fukuoka_saga/info/__icsFiles/afieldfile/2026/10/09/20261009_Shinkansen_Maintenance_Crew_and_Station_Staff_Job_Challenge_ShinOmuta_Station.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750267+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966895+09:00"
+    },
+    {
+      "id": "be946deebcc65dd9",
+      "title": "JR西・阪急など 茨木市駅 茨木フェスティバル",
+      "date": "2026-11-29",
+      "location": "茨木市駅",
+      "description": "JR西日本、阪急電鉄、阪急バスは、「茨木フェスティバル」を開催。開催日時は、2026年11月29日（日）10:00～15:00。開催場所は、茨木市駅北口構外コンコース。ガチャポンくじ、トレイントイくじ、子ども制服撮影会、スタンプラリー、JR",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.hankyu.co.jp/topics/detail/014178.html",
+      "fetched_at": "2026-11-29T10:47:22.966898+09:00"
+    },
+    {
+      "id": "4d9bd67a09275de2",
+      "title": "281系 阪和線車両基地巡りツアー",
+      "date": "2026-11-29",
+      "location": "",
+      "description": "JR西日本は、ツアー企画「鉄道のプロと特急列車に乗ってゆく 阪和線車両基地巡り」を開催。開催日時は、2026年11月29日（日）8:30頃～17:00頃。集合・解散は熊取駅。281系6両編成による団体臨時列車に乗車し、日根野支所・鳳派出所構",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://prtimes.jp/main/html/rd/p/000002429.000095753.html",
+      "fetched_at": "2026-11-29T10:47:22.966901+09:00"
     },
     {
       "id": "885447456794537d",
@@ -247,7 +104,59 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.seiburailway.jp/file.jsp?id=28970",
-      "fetched_at": "2026-11-28T12:01:24.750269+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966909+09:00"
+    },
+    {
+      "id": "927ac267840476b6",
+      "title": "特急あずさ 60周年記念 エキタグラリー",
+      "date": "2026-12-01",
+      "location": "",
+      "description": "JR東日本は、「『特急あずさ60周年記念』エキタグスタンプラリー」を開催。開催期間は、2026年12月1日（火）～2027年2月28日（日）。スマートフォンアプリ「エキタグ」を使用。対象駅は、新宿、立川、八王子、甲府、上諏訪、松本の各駅。ま",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jreast.co.jp/press/2026/hachioji_j/20261029_h02.pdf",
+      "fetched_at": "2026-11-29T10:47:22.966912+09:00"
+    },
+    {
+      "id": "8cdd61988f74b096",
+      "title": "京阪 エヴァ30周年記念展 開催記念フリーチケット 発売",
+      "date": "2026-12-01",
+      "location": "",
+      "description": "京阪電気鉄道は、ひらかたパークでの「エヴァンゲリオン」シリーズ30周年記念展「ALL OF EVANGELION」開催にあわせ、記念乗車券（京阪線フリーチケット）を発売。京阪線、石清水八幡宮参道ケーブルが1日乗り放題。台紙が付属。発売額は2",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.keihan.co.jp/corporate/info/release/assets/261009_keihan-railway.pdf",
+      "fetched_at": "2026-11-29T10:47:22.966915+09:00"
+    },
+    {
+      "id": "c6df74f456858984",
+      "title": "一畑電車 5009号・5109号引退記念乗車券 発売",
+      "date": "2026-12-01",
+      "location": "",
+      "description": "一畑電車は、「5009号・5109号引退記念乗車券」を発売。硬券タイプの1日フリー乗車券と台紙のセットで、発売額は2,300円。発売開始日は、2026年12月1日（火）。発売箇所は、出雲大社前、電鉄出雲市、雲州平田、松江しんじ湖温泉、川跡の",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://railway.ichibata.co.jp/news/m_event/%e3%80%90%e3%81%82%e3%82%8a%e3%81%8c%e3%81%a8%e3%81%865009%e5%8f%b7%e3%83%bb5109%e5%8f%b7%e8%bb%8a%e3%80%91%e5%bc%95%e9%80%80%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%ae%e9%96%8b/",
+      "fetched_at": "2026-11-29T10:47:22.966918+09:00"
+    },
+    {
+      "id": "f8187fa9b774b359",
+      "title": "秩父鉄道 THE ALFEE 秩父夜祭2026記念乗車券 発売",
+      "date": "2026-12-01",
+      "location": "",
+      "description": "秩父鉄道は、「THE ALFEE 秩父夜祭2026 記念乗車券」を発売。乗車券1枚と台紙のセットで、発売額は1,000円。発売期間は、2026年12月1日（火）～2027年1月11日（月・祝）。発売箇所は、羽生、熊谷、寄居、長瀞、秩父、御花",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.chichibu-railway.co.jp/blog/news/thealfee2026/",
+      "fetched_at": "2026-11-29T10:47:22.966921+09:00"
     },
     {
       "id": "05fd82e00d202208",
@@ -260,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/omiya_j/20261029_o01.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750272+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966923+09:00"
     },
     {
       "id": "379335b4f1cbdf99",
@@ -273,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/11/11/items/261111_00_press_westexpressginga.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750274+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966926+09:00"
     },
     {
       "id": "d1ec2d2cfc3d05b6",
@@ -286,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.toyotetsu.com/news/000670.html",
-      "fetched_at": "2026-11-28T12:01:24.750285+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966929+09:00"
     },
     {
       "id": "668436ad8f9bac37",
@@ -299,7 +208,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/cms-pdf/news/20261106101240tZ8YMi-63TjUw97XYOk2LQ.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750287+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966931+09:00"
     },
     {
       "id": "297c9dd3708e1645",
@@ -312,7 +221,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.nta.co.jp/jrodekakenet/plan/202612_v9last/",
-      "fetched_at": "2026-11-28T12:01:24.750289+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966933+09:00"
     },
     {
       "id": "12256103ce51eeae",
@@ -325,7 +234,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002479.000095753.html",
-      "fetched_at": "2026-11-28T12:01:24.750292+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966936+09:00"
     },
     {
       "id": "1ba5d1b0c3d9b3de",
@@ -338,7 +247,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-11-28T12:01:24.750294+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966938+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -351,7 +260,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-11-28T12:01:24.750296+09:00"
+      "fetched_at": "2026-11-29T10:47:22.966940+09:00"
+    },
+    {
+      "id": "47a005209bfe9d3b",
+      "title": "阪急 大阪梅田 鉄道×SKYフェス",
+      "date": "2026-12-19",
+      "location": "",
+      "description": "阪急電鉄は、「2026 大阪梅田 鉄道×SKYフェス」を開催。開催日時は、2026年12月19日（土）10:00～14:00。開催場所は、大阪梅田駅。踏切渡り方教室、〇×クイズ大会、子ども制服着用記念撮影会、避難はしご体験、ホームの高さ体感",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
+      "fetched_at": "2026-11-29T10:47:22.966943+09:00"
     }
   ]
 }
