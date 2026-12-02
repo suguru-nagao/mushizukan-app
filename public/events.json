@@ -1,72 +1,7 @@
 {
-  "generated_at": "2026-12-01T18:40:58.437600+09:00",
+  "generated_at": "2026-12-03T01:31:49.749352+09:00",
   "count": 15,
   "events": [
-    {
-      "id": "885447456794537d",
-      "title": "西武 THE ALFEE コラボ記念乗車券 発売",
-      "date": "2026-12-01",
-      "location": "",
-      "description": "西武鉄道は、「西武鉄道×THE ALFEE コラボ記念乗車券」を発売。大人用の西武線全線1日フリーきっぷ1枚と台紙のセットで、発売額は2,000円。発売期間は、2026年12月1日（火）7:00～2027年1月11日（月・祝）。発売箇所は、",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.seiburailway.jp/file.jsp?id=28970",
-      "fetched_at": "2026-12-01T18:40:58.437543+09:00"
-    },
-    {
-      "id": "927ac267840476b6",
-      "title": "特急あずさ 60周年記念 エキタグラリー",
-      "date": "2026-12-01",
-      "location": "",
-      "description": "JR東日本は、「『特急あずさ60周年記念』エキタグスタンプラリー」を開催。開催期間は、2026年12月1日（火）～2027年2月28日（日）。スマートフォンアプリ「エキタグ」を使用。対象駅は、新宿、立川、八王子、甲府、上諏訪、松本の各駅。ま",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/hachioji_j/20261029_h02.pdf",
-      "fetched_at": "2026-12-01T18:40:58.437554+09:00"
-    },
-    {
-      "id": "8cdd61988f74b096",
-      "title": "京阪 エヴァ30周年記念展 開催記念フリーチケット 発売",
-      "date": "2026-12-01",
-      "location": "",
-      "description": "京阪電気鉄道は、ひらかたパークでの「エヴァンゲリオン」シリーズ30周年記念展「ALL OF EVANGELION」開催にあわせ、記念乗車券（京阪線フリーチケット）を発売。京阪線、石清水八幡宮参道ケーブルが1日乗り放題。台紙が付属。発売額は2",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.keihan.co.jp/corporate/info/release/assets/261009_keihan-railway.pdf",
-      "fetched_at": "2026-12-01T18:40:58.437558+09:00"
-    },
-    {
-      "id": "c6df74f456858984",
-      "title": "一畑電車 5009号・5109号引退記念乗車券 発売",
-      "date": "2026-12-01",
-      "location": "",
-      "description": "一畑電車は、「5009号・5109号引退記念乗車券」を発売。硬券タイプの1日フリー乗車券と台紙のセットで、発売額は2,300円。発売開始日は、2026年12月1日（火）。発売箇所は、出雲大社前、電鉄出雲市、雲州平田、松江しんじ湖温泉、川跡の",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://railway.ichibata.co.jp/news/m_event/%e3%80%90%e3%81%82%e3%82%8a%e3%81%8c%e3%81%a8%e3%81%865009%e5%8f%b7%e3%83%bb5109%e5%8f%b7%e8%bb%8a%e3%80%91%e5%bc%95%e9%80%80%e8%a8%98%e5%bf%b5%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%ae%e9%96%8b/",
-      "fetched_at": "2026-12-01T18:40:58.437561+09:00"
-    },
-    {
-      "id": "f8187fa9b774b359",
-      "title": "秩父鉄道 THE ALFEE 秩父夜祭2026記念乗車券 発売",
-      "date": "2026-12-01",
-      "location": "",
-      "description": "秩父鉄道は、「THE ALFEE 秩父夜祭2026 記念乗車券」を発売。乗車券1枚と台紙のセットで、発売額は1,000円。発売期間は、2026年12月1日（火）～2027年1月11日（月・祝）。発売箇所は、羽生、熊谷、寄居、長瀞、秩父、御花",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.chichibu-railway.co.jp/blog/news/thealfee2026/",
-      "fetched_at": "2026-12-01T18:40:58.437564+09:00"
-    },
     {
       "id": "de8e98a0b3827619",
       "title": "秩父鉄道 秩父夜祭 架線切り離し見学ツアー",
@@ -78,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.chichibu-railway.co.jp/blog/news/yomatsuri2026/",
-      "fetched_at": "2026-12-01T18:40:58.437568+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749272+09:00"
     },
     {
       "id": "05fd82e00d202208",
@@ -91,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/omiya_j/20261029_o01.pdf",
-      "fetched_at": "2026-12-01T18:40:58.437570+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749283+09:00"
     },
     {
       "id": "379335b4f1cbdf99",
@@ -104,7 +39,72 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/11/11/items/261111_00_press_westexpressginga.pdf",
-      "fetched_at": "2026-12-01T18:40:58.437578+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749290+09:00"
+    },
+    {
+      "id": "6ac6738908e0fa9d",
+      "title": "E657系 上野～田端操車場～土浦間 常磐線開業130周年 記念ツアー",
+      "date": "2026-12-05",
+      "location": "",
+      "description": "JR東日本は、常磐線田端～土浦間開業130周年を記念して、E657系による団体臨時列車の乗車イベントを開催。開催日は、2026年12月5日（土）。集合場所（受付時間）は、上野駅入谷改札外（8:20～9:00）。団体臨時列車の運転区間は、上野",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
+      "fetched_at": "2026-12-03T01:31:49.749295+09:00"
+    },
+    {
+      "id": "b823619fe31c5a24",
+      "title": "秋田総合車両ベース南秋田 EV-E801系 見学イベント",
+      "date": "2026-12-05",
+      "location": "",
+      "description": "JR東日本は、事前申込制イベント「【男鹿線全線開通110周年特別企画】ACCUM を知ろう！秋田総合車両ベース（南秋田）見学ツアー」を開催。開催日は、2026年12月5日（土）。集合場所（受付時間）は秋田駅中央口（10:30）。臨時回送列車",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jreast.co.jp/press/2026/akita_j/20261116_a01.pdf",
+      "fetched_at": "2026-12-03T01:31:49.749300+09:00"
+    },
+    {
+      "id": "0827a80aa564575b",
+      "title": "小田急 海老名中央公園 ファミリーファンフェスタ2026",
+      "date": "2026-12-05",
+      "location": "海老名中央公園",
+      "description": "小田急電鉄は、「おだきゅうFamily Funフェスタ2026」を開催。開催日時は、2026年12月5日（土）、6日（日）の各日10:00～16:00。開催場所は、海老名中央公園。入場無料（一部コンテンツは有料）。制服着用なりきり体験、グッ",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.odakyu.jp/news/makhce00000036ku-att/makhce00000036l1.pdf",
+      "fetched_at": "2026-12-03T01:31:49.749305+09:00"
+    },
+    {
+      "id": "e62416a1a60d893c",
+      "title": "三鷹車両ベース ふるさと納税 親子向け メンテナンス体験イベント",
+      "date": "2026-12-05",
+      "location": "",
+      "description": "JR東日本立川事業本部は、三鷹市のふるさと納税返礼品として、「親子向け『三鷹車両ベースメンテナンス体験』」を開催。開催日時は、2026年12月5日（土）8:30～13:00。開催場所は、三鷹車両ベース。三鷹駅→車庫間での入区列車乗車体験、運",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jreast.co.jp/press/2026/hachioji_j/20261007_h01.pdf",
+      "fetched_at": "2026-12-03T01:31:49.749310+09:00"
+    },
+    {
+      "id": "c7798f5c4bba539f",
+      "title": "鷲宮保守基地 新幹線保守用車 運転・乗車体験イベント",
+      "date": "2026-12-05",
+      "location": "",
+      "description": "JR東日本は、事前申込制企画として、鷲宮保守基地でのイベントを開催。開催日時は、2026年12月5日（土）12:10～16:00。開催場所は、鷲宮保守基地。新幹線保守用車の運転体験、保守基地と本線の間の回送線の乗車体験、保守用車作業台での電",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jreast.co.jp/press/2026/omiya_j/20261016_o01.pdf",
+      "fetched_at": "2026-12-03T01:31:49.749318+09:00"
     },
     {
       "id": "d1ec2d2cfc3d05b6",
@@ -117,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.toyotetsu.com/news/000670.html",
-      "fetched_at": "2026-12-01T18:40:58.437582+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749322+09:00"
     },
     {
       "id": "668436ad8f9bac37",
@@ -130,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/cms-pdf/news/20261106101240tZ8YMi-63TjUw97XYOk2LQ.pdf",
-      "fetched_at": "2026-12-01T18:40:58.437585+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749327+09:00"
     },
     {
       "id": "297c9dd3708e1645",
@@ -143,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.nta.co.jp/jrodekakenet/plan/202612_v9last/",
-      "fetched_at": "2026-12-01T18:40:58.437588+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749332+09:00"
     },
     {
       "id": "12256103ce51eeae",
@@ -156,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002479.000095753.html",
-      "fetched_at": "2026-12-01T18:40:58.437590+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749337+09:00"
     },
     {
       "id": "1ba5d1b0c3d9b3de",
@@ -169,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-01T18:40:58.437593+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749342+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -182,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-01T18:40:58.437596+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749346+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -195,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-01T18:40:58.437599+09:00"
+      "fetched_at": "2026-12-03T01:31:49.749350+09:00"
     }
   ]
 }
