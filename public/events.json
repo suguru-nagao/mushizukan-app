@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-03T01:31:49.749352+09:00",
-  "count": 15,
+  "generated_at": "2026-12-04T05:48:49.439389+09:00",
+  "count": 14,
   "events": [
-    {
-      "id": "de8e98a0b3827619",
-      "title": "秩父鉄道 秩父夜祭 架線切り離し見学ツアー",
-      "date": "2026-12-03",
-      "location": "",
-      "description": "秩父鉄道は、「秩父夜祭架線切り離し・屋台見学ツアー」を開催。開催日時は、2026年12月3日（木）19:00～21:00頃。集合場所（受付時間）は秩父駅前（18:20～18:40）。御花畑駅へ列車で移動後、同駅ホーム特設スペースにて、架線切",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.chichibu-railway.co.jp/blog/news/yomatsuri2026/",
-      "fetched_at": "2026-12-03T01:31:49.749272+09:00"
-    },
     {
       "id": "05fd82e00d202208",
       "title": "川越車両ベース 八高線開業95周年記念編成 お披露目撮影会",
@@ -26,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/omiya_j/20261029_o01.pdf",
-      "fetched_at": "2026-12-03T01:31:49.749283+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439316+09:00"
     },
     {
       "id": "379335b4f1cbdf99",
@@ -39,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/11/11/items/261111_00_press_westexpressginga.pdf",
-      "fetched_at": "2026-12-03T01:31:49.749290+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439330+09:00"
     },
     {
       "id": "6ac6738908e0fa9d",
@@ -52,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
-      "fetched_at": "2026-12-03T01:31:49.749295+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439335+09:00"
     },
     {
       "id": "b823619fe31c5a24",
@@ -65,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/akita_j/20261116_a01.pdf",
-      "fetched_at": "2026-12-03T01:31:49.749300+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439340+09:00"
     },
     {
       "id": "0827a80aa564575b",
@@ -78,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.odakyu.jp/news/makhce00000036ku-att/makhce00000036l1.pdf",
-      "fetched_at": "2026-12-03T01:31:49.749305+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439344+09:00"
     },
     {
       "id": "e62416a1a60d893c",
@@ -91,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/hachioji_j/20261007_h01.pdf",
-      "fetched_at": "2026-12-03T01:31:49.749310+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439349+09:00"
     },
     {
       "id": "c7798f5c4bba539f",
@@ -104,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/omiya_j/20261016_o01.pdf",
-      "fetched_at": "2026-12-03T01:31:49.749318+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439354+09:00"
     },
     {
       "id": "d1ec2d2cfc3d05b6",
@@ -117,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.toyotetsu.com/news/000670.html",
-      "fetched_at": "2026-12-03T01:31:49.749322+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439362+09:00"
     },
     {
       "id": "668436ad8f9bac37",
@@ -130,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/cms-pdf/news/20261106101240tZ8YMi-63TjUw97XYOk2LQ.pdf",
-      "fetched_at": "2026-12-03T01:31:49.749327+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439367+09:00"
     },
     {
       "id": "297c9dd3708e1645",
@@ -143,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.nta.co.jp/jrodekakenet/plan/202612_v9last/",
-      "fetched_at": "2026-12-03T01:31:49.749332+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439372+09:00"
     },
     {
       "id": "12256103ce51eeae",
@@ -156,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002479.000095753.html",
-      "fetched_at": "2026-12-03T01:31:49.749337+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439376+09:00"
     },
     {
       "id": "1ba5d1b0c3d9b3de",
@@ -169,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-03T01:31:49.749342+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439379+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -182,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-03T01:31:49.749346+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439383+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -195,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-03T01:31:49.749350+09:00"
+      "fetched_at": "2026-12-04T05:48:49.439387+09:00"
     }
   ]
 }
