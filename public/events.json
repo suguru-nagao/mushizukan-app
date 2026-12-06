@@ -1,111 +1,7 @@
 {
-  "generated_at": "2026-12-05T11:44:33.179490+09:00",
-  "count": 16,
+  "generated_at": "2026-12-06T10:59:59.405894+09:00",
+  "count": 17,
   "events": [
-    {
-      "id": "05fd82e00d202208",
-      "title": "川越車両ベース 八高線開業95周年記念編成 お披露目撮影会",
-      "date": "2026-12-05",
-      "location": "",
-      "description": "JR東日本大宮事業本部は、事前申込制イベント「八高線開業95周年記念編成お披露目撮影会」を開催。開催日時は、2026年12月5日（土）、6日（日）の各日15:10～18:50。開催場所は、川越車両ベース。屋外収容線に、八高線用209系・E2",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/omiya_j/20261029_o01.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179407+09:00"
-    },
-    {
-      "id": "379335b4f1cbdf99",
-      "title": "WEST EXPRESS 銀河 琵琶湖一周ツアー",
-      "date": "2026-12-05",
-      "location": "で滋賀県",
-      "description": "JR西日本、日本旅行は、ツアー企画「WEST EXPRESS 銀河で行く 琵琶湖を一周 滋賀への旅 日帰り」を開催。旅行日は、2026年12月5日（土）、19日（土）の各日日帰り。「WEST EXPRESS 銀河」による団体臨時列車に乗車。",
-      "prefecture": "で滋賀県",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.westjr.co.jp/press/article/2026/11/11/items/261111_00_press_westexpressginga.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179419+09:00"
-    },
-    {
-      "id": "6ac6738908e0fa9d",
-      "title": "E657系 上野～田端操車場～土浦間 常磐線開業130周年 記念ツアー",
-      "date": "2026-12-05",
-      "location": "",
-      "description": "JR東日本は、常磐線田端～土浦間開業130周年を記念して、E657系による団体臨時列車の乗車イベントを開催。開催日は、2026年12月5日（土）。集合場所（受付時間）は、上野駅入谷改札外（8:20～9:00）。団体臨時列車の運転区間は、上野",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179440+09:00"
-    },
-    {
-      "id": "b823619fe31c5a24",
-      "title": "秋田総合車両ベース南秋田 EV-E801系 見学イベント",
-      "date": "2026-12-05",
-      "location": "",
-      "description": "JR東日本は、事前申込制イベント「【男鹿線全線開通110周年特別企画】ACCUM を知ろう！秋田総合車両ベース（南秋田）見学ツアー」を開催。開催日は、2026年12月5日（土）。集合場所（受付時間）は秋田駅中央口（10:30）。臨時回送列車",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/akita_j/20261116_a01.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179445+09:00"
-    },
-    {
-      "id": "0827a80aa564575b",
-      "title": "小田急 海老名中央公園 ファミリーファンフェスタ2026",
-      "date": "2026-12-05",
-      "location": "海老名中央公園",
-      "description": "小田急電鉄は、「おだきゅうFamily Funフェスタ2026」を開催。開催日時は、2026年12月5日（土）、6日（日）の各日10:00～16:00。開催場所は、海老名中央公園。入場無料（一部コンテンツは有料）。制服着用なりきり体験、グッ",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.odakyu.jp/news/makhce00000036ku-att/makhce00000036l1.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179449+09:00"
-    },
-    {
-      "id": "e62416a1a60d893c",
-      "title": "三鷹車両ベース ふるさと納税 親子向け メンテナンス体験イベント",
-      "date": "2026-12-05",
-      "location": "",
-      "description": "JR東日本立川事業本部は、三鷹市のふるさと納税返礼品として、「親子向け『三鷹車両ベースメンテナンス体験』」を開催。開催日時は、2026年12月5日（土）8:30～13:00。開催場所は、三鷹車両ベース。三鷹駅→車庫間での入区列車乗車体験、運",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/hachioji_j/20261007_h01.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179454+09:00"
-    },
-    {
-      "id": "c7798f5c4bba539f",
-      "title": "鷲宮保守基地 新幹線保守用車 運転・乗車体験イベント",
-      "date": "2026-12-05",
-      "location": "",
-      "description": "JR東日本は、事前申込制企画として、鷲宮保守基地でのイベントを開催。開催日時は、2026年12月5日（土）12:10～16:00。開催場所は、鷲宮保守基地。新幹線保守用車の運転体験、保守基地と本線の間の回送線の乗車体験、保守用車作業台での電",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/omiya_j/20261016_o01.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179458+09:00"
-    },
-    {
-      "id": "945d34a6d1882b2b",
-      "title": "小田急 沿線ものがたり エキタグスタンプラリー",
-      "date": "2026-12-05",
-      "location": "",
-      "description": "小田急電鉄は、デジタルスタンプラリー「おだきゅう沿線ものがたり」を開催。「エキタグ」によるデジタルスタンプラリーで、小田急線全70駅を「駅舎編」（9駅）、「車両編（22駅）、「建物編」（18駅）、「風景編」（21駅）の4テーマに分類。開催期",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.odakyu.jp/news/sqhj7l0000000pex-att/sqhj7l0000000pf4.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179465+09:00"
-    },
     {
       "id": "d1ec2d2cfc3d05b6",
       "title": "豊橋鉄道 第2回 豊鉄フェスタ",
@@ -117,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.toyotetsu.com/news/000670.html",
-      "fetched_at": "2026-12-05T11:44:33.179469+09:00"
+      "fetched_at": "2026-12-06T10:59:59.405813+09:00"
     },
     {
       "id": "668436ad8f9bac37",
@@ -130,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/cms-pdf/news/20261106101240tZ8YMi-63TjUw97XYOk2LQ.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179472+09:00"
+      "fetched_at": "2026-12-06T10:59:59.405823+09:00"
     },
     {
       "id": "01c5c140a825c592",
@@ -143,7 +39,59 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002428.000095753.html",
-      "fetched_at": "2026-12-05T11:44:33.179476+09:00"
+      "fetched_at": "2026-12-06T10:59:59.405829+09:00"
+    },
+    {
+      "id": "2f1d9072bee67e7a",
+      "title": "【中止】野岩鉄道 6050型貸切列車ツアー",
+      "date": "2026-12-06",
+      "location": "",
+      "description": "【12月2日追記：本ツアーは催行中止となりました】野岩鉄道は、ツアー企画「【野岩鉄道開業40周年記念】6050型2両編成で行く往復貸切列車の旅！」を開催。旅行日は、2026年12月6日（日）の日帰り。6050型2両編成の貸切列車に乗車。乗車",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "http://www.yagan.co.jp/information/detail.php?id=143",
+      "fetched_at": "2026-12-06T10:59:59.405833+09:00"
+    },
+    {
+      "id": "1e2e480e5e172daa",
+      "title": "若桜鉄道 高校生考案 貸切列車 スペシャルイベント",
+      "date": "2026-12-06",
+      "location": "郡家駅",
+      "description": "八頭高等学校2年生「翠陵探求」若桜鉄道チームは、「若桜鉄道スペシャルイベント」を開催。開催日時は、2026年12月6日（日）11:00～14:00。集合場所は郡家駅。貸切列車に乗車し、クイズ大会、アナウンス・ドア開閉・汽笛吹鳴体験などを実施",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://wakatetsu.co.jp/archives/news/%e5%85%ab%e9%a0%ad%e9%ab%98%e7%ad%89%e5%ad%a6%e6%a0%a1%e7%94%9f%e5%be%92%e8%80%83%e6%a1%88%e3%80%8c%e8%8b%a5%e6%a1%9c%e9%89%84%e9%81%93%e3%82%b9%e3%83%9a%e3%82%b7%e3%83%a3%e3%83%ab%e3%82%a4%e3%83%99",
+      "fetched_at": "2026-12-06T10:59:59.405837+09:00"
+    },
+    {
+      "id": "d0eaaa2a75274ca0",
+      "title": "岳南電車 乗車券・入場券100枚セット 発売受付",
+      "date": "2026-12-07",
+      "location": "",
+      "description": "岳南電車は、「昭和100年記念 岳南鉄道線 乗車券・入場券100枚セット」を発売。岳南鉄道線10駅すべての駅間の乗車券、普段は発売していない無人駅を含めた全10駅の入場券（計100枚）と台紙のセットで、発売額は27,000円（送料込）。購入",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.gakutetsu.jp/topics/showa100th.html",
+      "fetched_at": "2026-12-06T10:59:59.405842+09:00"
+    },
+    {
+      "id": "399836d0d640fc3e",
+      "title": "旧新橋停車場 鉄道博物館収蔵資料展 開催",
+      "date": "2026-12-08",
+      "location": "鉄道博物館",
+      "description": "旧新橋停車場 鉄道歴史展示室は、同館で第70回企画展「鉄道博物館収蔵資料展」を開催。開催期間は、2026年12月8日（火）～2027年3月22日（月・祝）。鉄道博物館の収蔵資料のうち、通常非公開のものを中心に展示。",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.ejrcf.or.jp/shinbashi/",
+      "fetched_at": "2026-12-06T10:59:59.405846+09:00"
     },
     {
       "id": "297c9dd3708e1645",
@@ -156,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.nta.co.jp/jrodekakenet/plan/202612_v9last/",
-      "fetched_at": "2026-12-05T11:44:33.179479+09:00"
+      "fetched_at": "2026-12-06T10:59:59.405855+09:00"
     },
     {
       "id": "12256103ce51eeae",
@@ -169,7 +117,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002479.000095753.html",
-      "fetched_at": "2026-12-05T11:44:33.179482+09:00"
+      "fetched_at": "2026-12-06T10:59:59.405859+09:00"
+    },
+    {
+      "id": "2744ce661bf52fab",
+      "title": "常磐線 田端～土浦間開業130周年記念 エキタグスタンプラリー",
+      "date": "2026-12-11",
+      "location": "",
+      "description": "JR東日本は、常磐線田端～土浦間開業130周年を記念して、「記憶を辿るエキタグスタンプラリー 〜つなぐ、つながる常磐線〜」を開催。開催期間は、第1期が2026年12月11日（金）～2027年3月28日（日）、第2期が4月16日（金）～7月1",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
+      "fetched_at": "2026-12-06T10:59:59.405864+09:00"
+    },
+    {
+      "id": "f7bdf0c6a37f73c5",
+      "title": "えちごトキめき鉄道 トキ鉄18きっぷ 冬季 発売",
+      "date": "2026-12-11",
+      "location": "",
+      "description": "えちごトキめき鉄道は、「トキ鉄18きっぷ」（冬季用）を発売。えちごトキめき鉄道全線で、普通・快速列車の普通車自由席が1日乗り放題。「えちごトキめきリゾート雪月花」は乗車不可。当日有効の「青春18きっぷ」所持者を対象に発売。大人用のみの発売で",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.echigo-tokimeki.co.jp/information/detail?id=2252",
+      "fetched_at": "2026-12-06T10:59:59.405868+09:00"
     },
     {
       "id": "1ba5d1b0c3d9b3de",
@@ -182,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-05T11:44:33.179484+09:00"
+      "fetched_at": "2026-12-06T10:59:59.405872+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -195,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-05T11:44:33.179486+09:00"
+      "fetched_at": "2026-12-06T10:59:59.405877+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -208,7 +182,46 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-05T11:44:33.179489+09:00"
+      "fetched_at": "2026-12-06T10:59:59.405881+09:00"
+    },
+    {
+      "id": "311ae29d076dfd23",
+      "title": "東武・やおきん 駄菓子スタンプラリー",
+      "date": "2026-12-19",
+      "location": "",
+      "description": "東武鉄道は、やおきんとのコラボによる「駄菓子スタンプラリー」第3弾を開催。開催期間は、2026年12月19日（土）～2027年1月31日（日）。東武スカイツリーラインのとうきょうスカイツリー～鐘ヶ淵間の各駅、亀戸線各駅に設置のスタンプ（計8",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.tobu.co.jp/file.jsp?id=130478",
+      "fetched_at": "2026-12-06T10:59:59.405885+09:00"
+    },
+    {
+      "id": "6f5a30e2e599c3bd",
+      "title": "いすみ鉄道 親子向け 運転士体験イベント",
+      "date": "2026-12-19",
+      "location": "",
+      "description": "JAF千葉支部は、親子向け事前申込制イベント「JAFデー がんばれ！いすみ鉄道『今日から私も鉄道運転士！』」を開催。開催日は2026年12月19日（土）で、10:00～12:15、13:45～16:00の2回開催。開催場所は、いすみ鉄道大多",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://isumirail.co.jp/blog/archives/11779",
+      "fetched_at": "2026-12-06T10:59:59.405888+09:00"
+    },
+    {
+      "id": "1d992113a5580d16",
+      "title": "水間鉄道 子ども向け 電車運転体験会",
+      "date": "2026-12-20",
+      "location": "",
+      "description": "水間鉄道は、事前申込制イベント「冬休みこども電車運転体験」を開催。開催日は2026年12月20日（日）で、午前の部（10:00～）、午後の部（13:15～）の2回開催。集合場所は、水間観音駅。水間車庫にて、車両の運転体験（車庫線約100メー",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
+      "fetched_at": "2026-12-06T10:59:59.405892+09:00"
     }
   ]
 }
