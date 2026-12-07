@@ -1,72 +1,7 @@
 {
-  "generated_at": "2026-12-06T10:59:59.405894+09:00",
-  "count": 17,
+  "generated_at": "2026-12-07T11:11:45.497539+09:00",
+  "count": 15,
   "events": [
-    {
-      "id": "d1ec2d2cfc3d05b6",
-      "title": "豊橋鉄道 第2回 豊鉄フェスタ",
-      "date": "2026-12-06",
-      "location": "共通のスタンプラリーもあり",
-      "description": "豊橋鉄道は、「第2回 豊鉄フェスタ」を開催。開催日時は、2026年12月6日（日）9:00～15:00。開催場所は、三河田原駅、赤岩口車庫。入場無料。三河田原駅にて、運転台記念撮影、Nゲージ展示、部品オークション、グッズ販売など、赤岩口車庫",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.toyotetsu.com/news/000670.html",
-      "fetched_at": "2026-12-06T10:59:59.405813+09:00"
-    },
-    {
-      "id": "668436ad8f9bac37",
-      "title": "東武 80000系 ローレル賞受賞記念 撮影会ツアー",
-      "date": "2026-12-06",
-      "location": "",
-      "description": "東武鉄道、クラブツーリズムは、80000系のローレル賞受賞を記念して、「受賞記念車両撮影会ツアー」を開催。旅行日は、2026年12月6日（日）の日帰り。80000系による貸切列車に乗車。乗車区間は、船橋（9:23発）～南栗橋（11:08着）",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.tobu.co.jp/cms-pdf/news/20261106101240tZ8YMi-63TjUw97XYOk2LQ.pdf",
-      "fetched_at": "2026-12-06T10:59:59.405823+09:00"
-    },
-    {
-      "id": "01c5c140a825c592",
-      "title": "うみやまむすび 団臨ラストランツアー",
-      "date": "2026-12-06",
-      "location": "",
-      "description": "JR西日本は、「うみやまむすび」の運転終了にあわせ、団体臨時列車としてのラストランツアーを開催。開催日は、2026年12月6日（日）、7日（月）。運転区間は、豊岡～浜坂間の往復。7日は、「うみやまむすび」乗車による洗浄体験も実施。申込は、「",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://prtimes.jp/main/html/rd/p/000002428.000095753.html",
-      "fetched_at": "2026-12-06T10:59:59.405829+09:00"
-    },
-    {
-      "id": "2f1d9072bee67e7a",
-      "title": "【中止】野岩鉄道 6050型貸切列車ツアー",
-      "date": "2026-12-06",
-      "location": "",
-      "description": "【12月2日追記：本ツアーは催行中止となりました】野岩鉄道は、ツアー企画「【野岩鉄道開業40周年記念】6050型2両編成で行く往復貸切列車の旅！」を開催。旅行日は、2026年12月6日（日）の日帰り。6050型2両編成の貸切列車に乗車。乗車",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "http://www.yagan.co.jp/information/detail.php?id=143",
-      "fetched_at": "2026-12-06T10:59:59.405833+09:00"
-    },
-    {
-      "id": "1e2e480e5e172daa",
-      "title": "若桜鉄道 高校生考案 貸切列車 スペシャルイベント",
-      "date": "2026-12-06",
-      "location": "郡家駅",
-      "description": "八頭高等学校2年生「翠陵探求」若桜鉄道チームは、「若桜鉄道スペシャルイベント」を開催。開催日時は、2026年12月6日（日）11:00～14:00。集合場所は郡家駅。貸切列車に乗車し、クイズ大会、アナウンス・ドア開閉・汽笛吹鳴体験などを実施",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://wakatetsu.co.jp/archives/news/%e5%85%ab%e9%a0%ad%e9%ab%98%e7%ad%89%e5%ad%a6%e6%a0%a1%e7%94%9f%e5%be%92%e8%80%83%e6%a1%88%e3%80%8c%e8%8b%a5%e6%a1%9c%e9%89%84%e9%81%93%e3%82%b9%e3%83%9a%e3%82%b7%e3%83%a3%e3%83%ab%e3%82%a4%e3%83%99",
-      "fetched_at": "2026-12-06T10:59:59.405837+09:00"
-    },
     {
       "id": "d0eaaa2a75274ca0",
       "title": "岳南電車 乗車券・入場券100枚セット 発売受付",
@@ -78,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.gakutetsu.jp/topics/showa100th.html",
-      "fetched_at": "2026-12-06T10:59:59.405842+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497450+09:00"
     },
     {
       "id": "399836d0d640fc3e",
@@ -91,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.ejrcf.or.jp/shinbashi/",
-      "fetched_at": "2026-12-06T10:59:59.405846+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497467+09:00"
     },
     {
       "id": "297c9dd3708e1645",
@@ -104,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.nta.co.jp/jrodekakenet/plan/202612_v9last/",
-      "fetched_at": "2026-12-06T10:59:59.405855+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497474+09:00"
     },
     {
       "id": "12256103ce51eeae",
@@ -117,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002479.000095753.html",
-      "fetched_at": "2026-12-06T10:59:59.405859+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497488+09:00"
     },
     {
       "id": "2744ce661bf52fab",
@@ -130,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
-      "fetched_at": "2026-12-06T10:59:59.405864+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497492+09:00"
     },
     {
       "id": "f7bdf0c6a37f73c5",
@@ -143,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.echigo-tokimeki.co.jp/information/detail?id=2252",
-      "fetched_at": "2026-12-06T10:59:59.405868+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497495+09:00"
     },
     {
       "id": "1ba5d1b0c3d9b3de",
@@ -156,7 +91,46 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-06T10:59:59.405872+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497498+09:00"
+    },
+    {
+      "id": "1ac464ea89d91b92",
+      "title": "黒磯駅 140周年記念イベント",
+      "date": "2026-12-12",
+      "location": "黒磯駅",
+      "description": "JR東日本栃木事業本部は、黒磯駅140周年記念イベントを開催。開催日時は、2026年12月12日（土）10:00～15:00。開催場所は、黒磯駅および同駅前広場。ミニ新幹線乗車体験（参加条件あり）、黒磯駅貴賓室公開（要入場券）、子ども制服着",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20260924_t01.pdf",
+      "fetched_at": "2026-12-07T11:11:45.497508+09:00"
+    },
+    {
+      "id": "ea05f347c935a520",
+      "title": "近鉄 楽 サンタ号",
+      "date": "2026-12-12",
+      "location": "",
+      "description": "近畿日本鉄道は、20000系「楽」による貸切列車「サンタ号」の乗車ツアーを開催。旅行日は、2026年12月12日（土）の日帰り。貸切列車の運転区間は、近鉄名古屋（8:37発）～鳥羽（10:18着）、鳥羽（15:48発）～近鉄名古屋（18:3",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://files.microcms-assets.io/assets/f76cb3f097104533921f6d6262a336ee/818817d81719491fb473f95d9c809082/oshirase_261118-1201.pdf",
+      "fetched_at": "2026-12-07T11:11:45.497512+09:00"
+    },
+    {
+      "id": "b242f4e39fd5d592",
+      "title": "鉄道博物館 ミニSL運転イベント",
+      "date": "2026-12-12",
+      "location": "鉄道博物館",
+      "description": "鉄道博物館は、JR東日本総合研修センターのスタッフによる、ミニSL運転イベントを開催。開催日時は、2026年12月12日（土）、13日（日）の各日11:00～12:30・13:30～15:00。開催場所は、同館北館「キッズライブラリー」横",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.railway-museum.jp/news/pdf/20261203_1.pdf",
+      "fetched_at": "2026-12-07T11:11:45.497515+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -169,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-06T10:59:59.405877+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497519+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -182,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-06T10:59:59.405881+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497521+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -195,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-06T10:59:59.405885+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497524+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -208,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-06T10:59:59.405888+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497532+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -221,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-06T10:59:59.405892+09:00"
+      "fetched_at": "2026-12-07T11:11:45.497536+09:00"
     }
   ]
 }
