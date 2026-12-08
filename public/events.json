@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-07T11:11:45.497539+09:00",
-  "count": 15,
+  "generated_at": "2026-12-08T15:57:36.071473+09:00",
+  "count": 16,
   "events": [
-    {
-      "id": "d0eaaa2a75274ca0",
-      "title": "岳南電車 乗車券・入場券100枚セット 発売受付",
-      "date": "2026-12-07",
-      "location": "",
-      "description": "岳南電車は、「昭和100年記念 岳南鉄道線 乗車券・入場券100枚セット」を発売。岳南鉄道線10駅すべての駅間の乗車券、普段は発売していない無人駅を含めた全10駅の入場券（計100枚）と台紙のセットで、発売額は27,000円（送料込）。購入",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.gakutetsu.jp/topics/showa100th.html",
-      "fetched_at": "2026-12-07T11:11:45.497450+09:00"
-    },
     {
       "id": "399836d0d640fc3e",
       "title": "旧新橋停車場 鉄道博物館収蔵資料展 開催",
@@ -26,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.ejrcf.or.jp/shinbashi/",
-      "fetched_at": "2026-12-07T11:11:45.497467+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071390+09:00"
     },
     {
       "id": "297c9dd3708e1645",
@@ -39,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.nta.co.jp/jrodekakenet/plan/202612_v9last/",
-      "fetched_at": "2026-12-07T11:11:45.497474+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071409+09:00"
     },
     {
       "id": "12256103ce51eeae",
@@ -52,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002479.000095753.html",
-      "fetched_at": "2026-12-07T11:11:45.497488+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071415+09:00"
     },
     {
       "id": "2744ce661bf52fab",
@@ -65,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
-      "fetched_at": "2026-12-07T11:11:45.497492+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071419+09:00"
     },
     {
       "id": "f7bdf0c6a37f73c5",
@@ -78,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.echigo-tokimeki.co.jp/information/detail?id=2252",
-      "fetched_at": "2026-12-07T11:11:45.497495+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071423+09:00"
     },
     {
       "id": "1ba5d1b0c3d9b3de",
@@ -91,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-07T11:11:45.497498+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071427+09:00"
     },
     {
       "id": "1ac464ea89d91b92",
@@ -104,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20260924_t01.pdf",
-      "fetched_at": "2026-12-07T11:11:45.497508+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071431+09:00"
     },
     {
       "id": "ea05f347c935a520",
@@ -117,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://files.microcms-assets.io/assets/f76cb3f097104533921f6d6262a336ee/818817d81719491fb473f95d9c809082/oshirase_261118-1201.pdf",
-      "fetched_at": "2026-12-07T11:11:45.497512+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071441+09:00"
     },
     {
       "id": "b242f4e39fd5d592",
@@ -130,7 +117,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.railway-museum.jp/news/pdf/20261203_1.pdf",
-      "fetched_at": "2026-12-07T11:11:45.497515+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071446+09:00"
+    },
+    {
+      "id": "a4faa3d629645ff8",
+      "title": "藤枝駅 クリスマスマーケット",
+      "date": "2026-12-12",
+      "location": "藤枝駅",
+      "description": "JR東海は、藤枝駅で「クリスマスマーケット」を開催。開催日時は、2026年12月12日（土）、13日（日）の各日10:00～17:00。会場は、藤枝駅1番線ホーム。飲食店を中心に出展。子ども制服着用記念撮影コーナーも設置。また、373系3両",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://jr-central.co.jp/news/release/_pdf/000046148.pdf",
+      "fetched_at": "2026-12-08T15:57:36.071449+09:00"
+    },
+    {
+      "id": "be7a063e311f4abb",
+      "title": "東京メトロ 親子向け 地下鉄博物館 スタッフ業務体験イベント",
+      "date": "2026-12-12",
+      "location": "地下鉄博物館",
+      "description": "東京メトロは、仕事体験イベント「東京メトロキッズチャレンジ」の一環として、「博物館スタッフのお仕事を体験しよう！」を開催。開催日時は、2026年12月12日（土）9:00～12:30。開催場所は、地下鉄博物館。博物館スタッフの業務体験などを",
+      "prefecture": "",
+      "city": "",
+      "themeId": "creature",
+      "source": "鉄道コム",
+      "url": "https://www.tokyometro.jp/news/2026/225521.html",
+      "fetched_at": "2026-12-08T15:57:36.071453+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -143,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-07T11:11:45.497519+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071457+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -156,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-07T11:11:45.497521+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071460+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -169,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-07T11:11:45.497524+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071464+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -182,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-07T11:11:45.497532+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071468+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -195,7 +208,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-07T11:11:45.497536+09:00"
+      "fetched_at": "2026-12-08T15:57:36.071471+09:00"
     }
   ]
 }
