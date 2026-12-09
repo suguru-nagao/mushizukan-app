@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-08T15:57:36.071473+09:00",
-  "count": 16,
+  "generated_at": "2026-12-09T14:15:31.190003+09:00",
+  "count": 15,
   "events": [
-    {
-      "id": "399836d0d640fc3e",
-      "title": "旧新橋停車場 鉄道博物館収蔵資料展 開催",
-      "date": "2026-12-08",
-      "location": "鉄道博物館",
-      "description": "旧新橋停車場 鉄道歴史展示室は、同館で第70回企画展「鉄道博物館収蔵資料展」を開催。開催期間は、2026年12月8日（火）～2027年3月22日（月・祝）。鉄道博物館の収蔵資料のうち、通常非公開のものを中心に展示。",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.ejrcf.or.jp/shinbashi/",
-      "fetched_at": "2026-12-08T15:57:36.071390+09:00"
-    },
     {
       "id": "297c9dd3708e1645",
       "title": "500系V9編成 最後の上り無待避走行・博多～新大阪間往復乗車ツアー",
@@ -26,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.nta.co.jp/jrodekakenet/plan/202612_v9last/",
-      "fetched_at": "2026-12-08T15:57:36.071409+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189954+09:00"
     },
     {
       "id": "12256103ce51eeae",
@@ -39,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002479.000095753.html",
-      "fetched_at": "2026-12-08T15:57:36.071415+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189965+09:00"
     },
     {
       "id": "2744ce661bf52fab",
@@ -52,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
-      "fetched_at": "2026-12-08T15:57:36.071419+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189968+09:00"
     },
     {
       "id": "f7bdf0c6a37f73c5",
@@ -65,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.echigo-tokimeki.co.jp/information/detail?id=2252",
-      "fetched_at": "2026-12-08T15:57:36.071423+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189971+09:00"
     },
     {
       "id": "1ba5d1b0c3d9b3de",
@@ -78,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-08T15:57:36.071427+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189973+09:00"
     },
     {
       "id": "1ac464ea89d91b92",
@@ -91,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20260924_t01.pdf",
-      "fetched_at": "2026-12-08T15:57:36.071431+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189976+09:00"
     },
     {
       "id": "ea05f347c935a520",
@@ -104,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://files.microcms-assets.io/assets/f76cb3f097104533921f6d6262a336ee/818817d81719491fb473f95d9c809082/oshirase_261118-1201.pdf",
-      "fetched_at": "2026-12-08T15:57:36.071441+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189979+09:00"
     },
     {
       "id": "b242f4e39fd5d592",
@@ -117,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.railway-museum.jp/news/pdf/20261203_1.pdf",
-      "fetched_at": "2026-12-08T15:57:36.071446+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189985+09:00"
     },
     {
       "id": "a4faa3d629645ff8",
@@ -130,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046148.pdf",
-      "fetched_at": "2026-12-08T15:57:36.071449+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189988+09:00"
     },
     {
       "id": "be7a063e311f4abb",
@@ -143,7 +130,7 @@
       "themeId": "creature",
       "source": "鉄道コム",
       "url": "https://www.tokyometro.jp/news/2026/225521.html",
-      "fetched_at": "2026-12-08T15:57:36.071453+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189990+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -156,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-08T15:57:36.071457+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189994+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -169,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-08T15:57:36.071460+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189996+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -182,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-08T15:57:36.071464+09:00"
+      "fetched_at": "2026-12-09T14:15:31.189998+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -195,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-08T15:57:36.071468+09:00"
+      "fetched_at": "2026-12-09T14:15:31.190000+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -208,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-08T15:57:36.071471+09:00"
+      "fetched_at": "2026-12-09T14:15:31.190002+09:00"
     }
   ]
 }
