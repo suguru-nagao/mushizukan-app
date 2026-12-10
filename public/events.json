@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-09T14:15:31.190003+09:00",
-  "count": 15,
+  "generated_at": "2026-12-10T18:08:48.456337+09:00",
+  "count": 17,
   "events": [
-    {
-      "id": "297c9dd3708e1645",
-      "title": "500系V9編成 最後の上り無待避走行・博多～新大阪間往復乗車ツアー",
-      "date": "2026-12-09",
-      "location": "",
-      "description": "日本旅行は、事前申込制ツアー「『ありがとう 500系 V9編成』最後の上り無待避運行（博多→新大阪）と博多～新大阪往復乗車」を開催。旅行日は、2026年12月9日（水）。500系による団体臨時列車に乗車。運転区間は、博多（9:58頃発）～新",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.nta.co.jp/jrodekakenet/plan/202612_v9last/",
-      "fetched_at": "2026-12-09T14:15:31.189954+09:00"
-    },
     {
       "id": "12256103ce51eeae",
       "title": "京都鉄道博物館 205系0番台 特別展示",
@@ -26,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002479.000095753.html",
-      "fetched_at": "2026-12-09T14:15:31.189965+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456280+09:00"
     },
     {
       "id": "2744ce661bf52fab",
@@ -39,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
-      "fetched_at": "2026-12-09T14:15:31.189968+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456289+09:00"
     },
     {
       "id": "f7bdf0c6a37f73c5",
@@ -52,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.echigo-tokimeki.co.jp/information/detail?id=2252",
-      "fetched_at": "2026-12-09T14:15:31.189971+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456293+09:00"
     },
     {
       "id": "1ba5d1b0c3d9b3de",
@@ -65,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-09T14:15:31.189973+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456296+09:00"
     },
     {
       "id": "1ac464ea89d91b92",
@@ -78,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20260924_t01.pdf",
-      "fetched_at": "2026-12-09T14:15:31.189976+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456299+09:00"
     },
     {
       "id": "ea05f347c935a520",
@@ -91,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://files.microcms-assets.io/assets/f76cb3f097104533921f6d6262a336ee/818817d81719491fb473f95d9c809082/oshirase_261118-1201.pdf",
-      "fetched_at": "2026-12-09T14:15:31.189979+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456302+09:00"
     },
     {
       "id": "b242f4e39fd5d592",
@@ -104,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.railway-museum.jp/news/pdf/20261203_1.pdf",
-      "fetched_at": "2026-12-09T14:15:31.189985+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456305+09:00"
     },
     {
       "id": "a4faa3d629645ff8",
@@ -117,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046148.pdf",
-      "fetched_at": "2026-12-09T14:15:31.189988+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456312+09:00"
     },
     {
       "id": "be7a063e311f4abb",
@@ -130,7 +117,7 @@
       "themeId": "creature",
       "source": "鉄道コム",
       "url": "https://www.tokyometro.jp/news/2026/225521.html",
-      "fetched_at": "2026-12-09T14:15:31.189990+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456316+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -143,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-09T14:15:31.189994+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456319+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -156,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-09T14:15:31.189996+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456322+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -169,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-09T14:15:31.189998+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456324+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -182,7 +169,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-09T14:15:31.190000+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456327+09:00"
+    },
+    {
+      "id": "03a2b2357534b326",
+      "title": "相鉄 2027ゆめきぼ八福スタンプラリー",
+      "date": "2026-12-19",
+      "location": "",
+      "description": "相模鉄道は、「2027ゆめきぼ八福スタンプラリー」を開催。開催期間は、2026年12月19日（土）～2027年2月7日（日）。相鉄線各駅でスタンプ帳を入手しスタート。スタンプの設置箇所は、ゆめが丘、希望ヶ丘、瀬谷の各駅、横浜瀬谷八福神の各寺",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.sotetsu.co.jp/pressrelease/train/r26-199/",
+      "fetched_at": "2026-12-10T18:08:48.456329+09:00"
+    },
+    {
+      "id": "960aed8a16b2ffa1",
+      "title": "草津線 サンタクロース乗車イベント",
+      "date": "2026-12-19",
+      "location": "",
+      "description": "JR西日本は、草津線でクリスマスイベントを開催。開催日は、2026年12月19日（土）。10:00頃～15:00頃、草津～貴生川間の列車6本にサンタクロースが乗車し、子どもにプレゼントを配布。草津駅ではハンドベル演奏、子ども向けイベント（9",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_kusatsu_santaclaus.pdf",
+      "fetched_at": "2026-12-10T18:08:48.456332+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -195,7 +208,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-09T14:15:31.190002+09:00"
+      "fetched_at": "2026-12-10T18:08:48.456334+09:00"
+    },
+    {
+      "id": "eaf4b059b17a7703",
+      "title": "博多南駅前ビル 500系・ドクターイエローパネル展",
+      "date": "2026-12-23",
+      "location": "博多南駅",
+      "description": "JR西日本は、博多南駅前ビル「ナカイチ」にて、ドクターイエロー・500系引退記念企画の一環として、パネル展示イベントを開催。開催期間は、2026年12月23日（水）～2027年1月5日（火）。ドクターイエローおよび500系の紹介、メッセージ",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
+      "fetched_at": "2026-12-10T18:08:48.456336+09:00"
     }
   ]
 }
