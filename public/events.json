@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-10T18:08:48.456337+09:00",
-  "count": 17,
+  "generated_at": "2026-12-11T19:46:05.663812+09:00",
+  "count": 19,
   "events": [
-    {
-      "id": "12256103ce51eeae",
-      "title": "京都鉄道博物館 205系0番台 特別展示",
-      "date": "2026-12-10",
-      "location": "京都鉄道博物館",
-      "description": "京都鉄道博物館は、205系0番台（NE404編成）の特別展示を実施。展示期間は、2026年12月10日（木）～14日（月）。展示時、クハ204形の前頭部・側面は「京阪神緩行線・阪和線色（新）」に、その他車両も異なるラッピングに変更。各日10",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://prtimes.jp/main/html/rd/p/000002479.000095753.html",
-      "fetched_at": "2026-12-10T18:08:48.456280+09:00"
-    },
     {
       "id": "2744ce661bf52fab",
       "title": "常磐線 田端～土浦間開業130周年記念 エキタグスタンプラリー",
@@ -26,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
-      "fetched_at": "2026-12-10T18:08:48.456289+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663762+09:00"
     },
     {
       "id": "f7bdf0c6a37f73c5",
@@ -39,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.echigo-tokimeki.co.jp/information/detail?id=2252",
-      "fetched_at": "2026-12-10T18:08:48.456293+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663769+09:00"
     },
     {
       "id": "1ba5d1b0c3d9b3de",
@@ -52,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-10T18:08:48.456296+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663772+09:00"
     },
     {
       "id": "1ac464ea89d91b92",
@@ -65,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20260924_t01.pdf",
-      "fetched_at": "2026-12-10T18:08:48.456299+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663774+09:00"
     },
     {
       "id": "ea05f347c935a520",
@@ -78,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://files.microcms-assets.io/assets/f76cb3f097104533921f6d6262a336ee/818817d81719491fb473f95d9c809082/oshirase_261118-1201.pdf",
-      "fetched_at": "2026-12-10T18:08:48.456302+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663777+09:00"
     },
     {
       "id": "b242f4e39fd5d592",
@@ -91,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.railway-museum.jp/news/pdf/20261203_1.pdf",
-      "fetched_at": "2026-12-10T18:08:48.456305+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663780+09:00"
     },
     {
       "id": "a4faa3d629645ff8",
@@ -104,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046148.pdf",
-      "fetched_at": "2026-12-10T18:08:48.456312+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663782+09:00"
     },
     {
       "id": "be7a063e311f4abb",
@@ -117,7 +104,46 @@
       "themeId": "creature",
       "source": "鉄道コム",
       "url": "https://www.tokyometro.jp/news/2026/225521.html",
-      "fetched_at": "2026-12-10T18:08:48.456316+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663789+09:00"
+    },
+    {
+      "id": "9ef92fbfbac9b9dc",
+      "title": "名鉄沿線ハイキング 名古屋臨海鉄道 機関車展示・名鉄グッズ販売イベント",
+      "date": "2026-12-13",
+      "location": "柴田駅",
+      "description": "名古屋鉄道は、「名鉄沿線ハイキング」の「名古屋の物流を支える名古屋臨海鉄道見学コース」を開催。開催日は、2026年12月13日（日）。スタート受付場所は柴田駅で、8:30～11:00に受付。柴田水処理センター みどりの「清流苑」、名古屋臨海",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.meitetsu.co.jp/hiking/railroad/detail/data1/1288685_8044.html",
+      "fetched_at": "2026-12-11T19:46:05.663792+09:00"
+    },
+    {
+      "id": "145a003596444796",
+      "title": "天竜浜名湖鉄道 天浜線フェスタ2026",
+      "date": "2026-12-13",
+      "location": "",
+      "description": "天竜浜名湖鉄道は、「天浜線フェスタ2026」を開催。開催日時は、2026年12月13日（日）10:00～15:00。開催場所は、天竜二俣駅構内。入場料は、大人500円、子ども（1歳～小学生）100円。天浜線利用の来場者は無料。車両展示、鉄道",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.tenhama.co.jp/events/37079/",
+      "fetched_at": "2026-12-11T19:46:05.663794+09:00"
+    },
+    {
+      "id": "1588f53fd6f931fc",
+      "title": "明知鉄道 VIVANT区間フリーきっぷ 発売",
+      "date": "2026-12-14",
+      "location": "",
+      "description": "明知鉄道は、映画「VIVANT」公開を記念して、「『VIVANT』区間フリー切符」を発売。恵那～岩村間のフリーきっぷで、発売額は980円。発売開始日は、2026年12月14日（月）。発売箇所は、恵那駅、岩村駅。発売数は3,000枚。記念品扱",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.aketetsu.co.jp/news/%e3%80%8evivant%e3%80%8f%e3%80%80%e5%8c%ba%e9%96%93%e3%83%95%e3%83%aa%e3%83%bc%e5%88%87%e7%ac%a6%e7%99%ba%e5%a3%b2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+      "fetched_at": "2026-12-11T19:46:05.663796+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -130,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-10T18:08:48.456319+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663798+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -143,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-10T18:08:48.456322+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663800+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -156,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-10T18:08:48.456324+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663802+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -169,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-10T18:08:48.456327+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663804+09:00"
     },
     {
       "id": "03a2b2357534b326",
@@ -182,7 +208,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.sotetsu.co.jp/pressrelease/train/r26-199/",
-      "fetched_at": "2026-12-10T18:08:48.456329+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663805+09:00"
     },
     {
       "id": "960aed8a16b2ffa1",
@@ -195,7 +221,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_kusatsu_santaclaus.pdf",
-      "fetched_at": "2026-12-10T18:08:48.456332+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663807+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -208,7 +234,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-10T18:08:48.456334+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663809+09:00"
     },
     {
       "id": "eaf4b059b17a7703",
@@ -221,7 +247,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-10T18:08:48.456336+09:00"
+      "fetched_at": "2026-12-11T19:46:05.663811+09:00"
     }
   ]
 }
