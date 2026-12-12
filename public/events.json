@@ -1,33 +1,7 @@
 {
-  "generated_at": "2026-12-11T19:46:05.663812+09:00",
-  "count": 19,
+  "generated_at": "2026-12-12T19:52:07.926889+09:00",
+  "count": 18,
   "events": [
-    {
-      "id": "2744ce661bf52fab",
-      "title": "常磐線 田端～土浦間開業130周年記念 エキタグスタンプラリー",
-      "date": "2026-12-11",
-      "location": "",
-      "description": "JR東日本は、常磐線田端～土浦間開業130周年を記念して、「記憶を辿るエキタグスタンプラリー 〜つなぐ、つながる常磐線〜」を開催。開催期間は、第1期が2026年12月11日（金）～2027年3月28日（日）、第2期が4月16日（金）～7月1",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261112_u01.pdf",
-      "fetched_at": "2026-12-11T19:46:05.663762+09:00"
-    },
-    {
-      "id": "f7bdf0c6a37f73c5",
-      "title": "えちごトキめき鉄道 トキ鉄18きっぷ 冬季 発売",
-      "date": "2026-12-11",
-      "location": "",
-      "description": "えちごトキめき鉄道は、「トキ鉄18きっぷ」（冬季用）を発売。えちごトキめき鉄道全線で、普通・快速列車の普通車自由席が1日乗り放題。「えちごトキめきリゾート雪月花」は乗車不可。当日有効の「青春18きっぷ」所持者を対象に発売。大人用のみの発売で",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.echigo-tokimeki.co.jp/information/detail?id=2252",
-      "fetched_at": "2026-12-11T19:46:05.663769+09:00"
-    },
     {
       "id": "1ba5d1b0c3d9b3de",
       "title": "黒磯駅 EF210形 乗車体験・撮影会",
@@ -39,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-11T19:46:05.663772+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926811+09:00"
     },
     {
       "id": "1ac464ea89d91b92",
@@ -52,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20260924_t01.pdf",
-      "fetched_at": "2026-12-11T19:46:05.663774+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926824+09:00"
     },
     {
       "id": "ea05f347c935a520",
@@ -65,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://files.microcms-assets.io/assets/f76cb3f097104533921f6d6262a336ee/818817d81719491fb473f95d9c809082/oshirase_261118-1201.pdf",
-      "fetched_at": "2026-12-11T19:46:05.663777+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926828+09:00"
     },
     {
       "id": "b242f4e39fd5d592",
@@ -78,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.railway-museum.jp/news/pdf/20261203_1.pdf",
-      "fetched_at": "2026-12-11T19:46:05.663780+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926831+09:00"
     },
     {
       "id": "a4faa3d629645ff8",
@@ -91,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046148.pdf",
-      "fetched_at": "2026-12-11T19:46:05.663782+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926835+09:00"
     },
     {
       "id": "be7a063e311f4abb",
@@ -104,7 +78,7 @@
       "themeId": "creature",
       "source": "鉄道コム",
       "url": "https://www.tokyometro.jp/news/2026/225521.html",
-      "fetched_at": "2026-12-11T19:46:05.663789+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926838+09:00"
     },
     {
       "id": "9ef92fbfbac9b9dc",
@@ -117,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.meitetsu.co.jp/hiking/railroad/detail/data1/1288685_8044.html",
-      "fetched_at": "2026-12-11T19:46:05.663792+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926841+09:00"
     },
     {
       "id": "145a003596444796",
@@ -130,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tenhama.co.jp/events/37079/",
-      "fetched_at": "2026-12-11T19:46:05.663794+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926856+09:00"
     },
     {
       "id": "1588f53fd6f931fc",
@@ -143,7 +117,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.aketetsu.co.jp/news/%e3%80%8evivant%e3%80%8f%e3%80%80%e5%8c%ba%e9%96%93%e3%83%95%e3%83%aa%e3%83%bc%e5%88%87%e7%ac%a6%e7%99%ba%e5%a3%b2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-      "fetched_at": "2026-12-11T19:46:05.663796+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926862+09:00"
+    },
+    {
+      "id": "f9d05191d82ced2d",
+      "title": "東京臨海高速鉄道 コミックマーケット109 1日乗車券 発売",
+      "date": "2026-12-14",
+      "location": "",
+      "description": "東京臨海高速鉄道は、「コミックマーケット109」の開催を記念して、同イベントのカタログ表紙デザインの「りんかい線1日乗車券」を発売。りんかい線全線が1日乗り放題。大人用のみの発売で、発売額は730円。発売開始日は、2026年12月14日（月",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.twr.co.jp/tabid/101/Default.aspx?itemid=1230&dispmid=860",
+      "fetched_at": "2026-12-12T19:52:07.926866+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -156,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-11T19:46:05.663798+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926869+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -169,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-11T19:46:05.663800+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926872+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -182,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-11T19:46:05.663802+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926874+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -195,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-11T19:46:05.663804+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926877+09:00"
     },
     {
       "id": "03a2b2357534b326",
@@ -208,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.sotetsu.co.jp/pressrelease/train/r26-199/",
-      "fetched_at": "2026-12-11T19:46:05.663805+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926879+09:00"
     },
     {
       "id": "960aed8a16b2ffa1",
@@ -221,7 +208,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_kusatsu_santaclaus.pdf",
-      "fetched_at": "2026-12-11T19:46:05.663807+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926882+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -234,7 +221,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-11T19:46:05.663809+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926885+09:00"
     },
     {
       "id": "eaf4b059b17a7703",
@@ -247,7 +234,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-11T19:46:05.663811+09:00"
+      "fetched_at": "2026-12-12T19:52:07.926887+09:00"
     }
   ]
 }
