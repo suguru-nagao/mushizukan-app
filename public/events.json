@@ -1,85 +1,7 @@
 {
-  "generated_at": "2026-12-12T19:52:07.926889+09:00",
-  "count": 18,
+  "generated_at": "2026-12-13T17:58:02.613470+09:00",
+  "count": 21,
   "events": [
-    {
-      "id": "1ba5d1b0c3d9b3de",
-      "title": "黒磯駅 EF210形 乗車体験・撮影会",
-      "date": "2026-12-12",
-      "location": "黒磯駅",
-      "description": "JR東日本栃木事業本部、JR貨物関東支社は、事前申込制イベント「貨物機関車プレミアム乗車体験＆撮影会」を開催。開催日は2026年12月12日（土）で、10:00～11:30、11:30～13:00、14:00～15:30の3回開催。開催場所",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20261104_t01.pdf",
-      "fetched_at": "2026-12-12T19:52:07.926811+09:00"
-    },
-    {
-      "id": "1ac464ea89d91b92",
-      "title": "黒磯駅 140周年記念イベント",
-      "date": "2026-12-12",
-      "location": "黒磯駅",
-      "description": "JR東日本栃木事業本部は、黒磯駅140周年記念イベントを開催。開催日時は、2026年12月12日（土）10:00～15:00。開催場所は、黒磯駅および同駅前広場。ミニ新幹線乗車体験（参加条件あり）、黒磯駅貴賓室公開（要入場券）、子ども制服着",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/tochigi_j/20260924_t01.pdf",
-      "fetched_at": "2026-12-12T19:52:07.926824+09:00"
-    },
-    {
-      "id": "ea05f347c935a520",
-      "title": "近鉄 楽 サンタ号",
-      "date": "2026-12-12",
-      "location": "",
-      "description": "近畿日本鉄道は、20000系「楽」による貸切列車「サンタ号」の乗車ツアーを開催。旅行日は、2026年12月12日（土）の日帰り。貸切列車の運転区間は、近鉄名古屋（8:37発）～鳥羽（10:18着）、鳥羽（15:48発）～近鉄名古屋（18:3",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://files.microcms-assets.io/assets/f76cb3f097104533921f6d6262a336ee/818817d81719491fb473f95d9c809082/oshirase_261118-1201.pdf",
-      "fetched_at": "2026-12-12T19:52:07.926828+09:00"
-    },
-    {
-      "id": "b242f4e39fd5d592",
-      "title": "鉄道博物館 ミニSL運転イベント",
-      "date": "2026-12-12",
-      "location": "鉄道博物館",
-      "description": "鉄道博物館は、JR東日本総合研修センターのスタッフによる、ミニSL運転イベントを開催。開催日時は、2026年12月12日（土）、13日（日）の各日11:00～12:30・13:30～15:00。開催場所は、同館北館「キッズライブラリー」横",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.railway-museum.jp/news/pdf/20261203_1.pdf",
-      "fetched_at": "2026-12-12T19:52:07.926831+09:00"
-    },
-    {
-      "id": "a4faa3d629645ff8",
-      "title": "藤枝駅 クリスマスマーケット",
-      "date": "2026-12-12",
-      "location": "藤枝駅",
-      "description": "JR東海は、藤枝駅で「クリスマスマーケット」を開催。開催日時は、2026年12月12日（土）、13日（日）の各日10:00～17:00。会場は、藤枝駅1番線ホーム。飲食店を中心に出展。子ども制服着用記念撮影コーナーも設置。また、373系3両",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://jr-central.co.jp/news/release/_pdf/000046148.pdf",
-      "fetched_at": "2026-12-12T19:52:07.926835+09:00"
-    },
-    {
-      "id": "be7a063e311f4abb",
-      "title": "東京メトロ 親子向け 地下鉄博物館 スタッフ業務体験イベント",
-      "date": "2026-12-12",
-      "location": "地下鉄博物館",
-      "description": "東京メトロは、仕事体験イベント「東京メトロキッズチャレンジ」の一環として、「博物館スタッフのお仕事を体験しよう！」を開催。開催日時は、2026年12月12日（土）9:00～12:30。開催場所は、地下鉄博物館。博物館スタッフの業務体験などを",
-      "prefecture": "",
-      "city": "",
-      "themeId": "creature",
-      "source": "鉄道コム",
-      "url": "https://www.tokyometro.jp/news/2026/225521.html",
-      "fetched_at": "2026-12-12T19:52:07.926838+09:00"
-    },
     {
       "id": "9ef92fbfbac9b9dc",
       "title": "名鉄沿線ハイキング 名古屋臨海鉄道 機関車展示・名鉄グッズ販売イベント",
@@ -91,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.meitetsu.co.jp/hiking/railroad/detail/data1/1288685_8044.html",
-      "fetched_at": "2026-12-12T19:52:07.926841+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613385+09:00"
     },
     {
       "id": "145a003596444796",
@@ -104,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tenhama.co.jp/events/37079/",
-      "fetched_at": "2026-12-12T19:52:07.926856+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613397+09:00"
     },
     {
       "id": "1588f53fd6f931fc",
@@ -117,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.aketetsu.co.jp/news/%e3%80%8evivant%e3%80%8f%e3%80%80%e5%8c%ba%e9%96%93%e3%83%95%e3%83%aa%e3%83%bc%e5%88%87%e7%ac%a6%e7%99%ba%e5%a3%b2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-      "fetched_at": "2026-12-12T19:52:07.926862+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613402+09:00"
     },
     {
       "id": "f9d05191d82ced2d",
@@ -130,7 +52,85 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.twr.co.jp/tabid/101/Default.aspx?itemid=1230&dispmid=860",
-      "fetched_at": "2026-12-12T19:52:07.926866+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613406+09:00"
+    },
+    {
+      "id": "4aac16bb32d5fc13",
+      "title": "地下鉄博物館 東西線相互直通運転60周年のあゆみ 特別展 開催",
+      "date": "2026-12-15",
+      "location": "地下鉄博物館",
+      "description": "地下鉄博物館は、特別展「東京メトロ東西線とJR線 相互直通運転60年のあゆみ展 東西線を走ったパープルライン」を開催。開催期間は、2026年12月15日（火）～2027年3月14日（日）。同館企画展示コーナーにて、東西線建設の背景や相互直通",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.tokyometro.jp/news/2026/225696.html",
+      "fetched_at": "2026-12-13T17:58:02.613410+09:00"
+    },
+    {
+      "id": "00d77214c5e8963c",
+      "title": "東海道新幹線 子ども向け ノベルティカード 配布",
+      "date": "2026-12-15",
+      "location": "",
+      "description": "JR東海は、東海道新幹線の子ども連れ利用者を対象に、乗務員よりノベルティカードを配布。配布期間は、2026年12月15日（火）～2027年1月11日（月・祝）。",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://jr-central.co.jp/news/release/_pdf/000046161.pdf",
+      "fetched_at": "2026-12-13T17:58:02.613413+09:00"
+    },
+    {
+      "id": "d8e723b190857f9d",
+      "title": "九州鉄道記念館 時刻表に載らない鉄道企画展 開催",
+      "date": "2026-12-15",
+      "location": "",
+      "description": "九州鉄道記念館は、「時刻表に載らない鉄道企画展」を開催。開催期間は、2026年12月15日（火）～2027年2月16日（火）（最終日は14:00まで）。鉄道フォトライフクリエーターの神谷武志氏による、時刻表に載らない鉄道（森林鉄道、保存鉄道",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "http://www.k-rhm.jp/news/detail.php?id=356",
+      "fetched_at": "2026-12-13T17:58:02.613417+09:00"
+    },
+    {
+      "id": "9e7fe56a0399854f",
+      "title": "京葉線・総武線・武蔵野線 エキタグスタンプラリー",
+      "date": "2026-12-18",
+      "location": "",
+      "description": "JR東日本は、「京葉線・総武線・武蔵野線エキタグスタンプラリー」を開催。開催期間は、2026年12月18日（金）～2027年3月22日（月・祝）。スマートフォンアプリ「エキタグ」を使用。対象スポットは、京葉線八丁堀～千葉みなと間、総武線市川",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jreast.co.jp/press/2026/chiba_j/20261207_c01.pdf",
+      "fetched_at": "2026-12-13T17:58:02.613425+09:00"
+    },
+    {
+      "id": "d8cd9f105cc1f949",
+      "title": "京都鉄道博物館 VR館 開業",
+      "date": "2026-12-18",
+      "location": "京都鉄道博物館",
+      "description": "京都鉄道博物館は、VR館「京都鉄道博物館 Presents 時空列車研究所 みらいスター 京都発→京都行」を開業。開業日は、2026年12月18日（金）。「時空列車」に乗車し、京都の過去・現在・ミライをVRで旅する体験型コンテンツで、1回約",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://prtimes.jp/main/html/rd/p/000002510.000095753.html",
+      "fetched_at": "2026-12-13T17:58:02.613430+09:00"
+    },
+    {
+      "id": "2e555c4f3fc8f342",
+      "title": "松浦鉄道 子ども100円フリーきっぷ 発売",
+      "date": "2026-12-18",
+      "location": "",
+      "description": "松浦鉄道は、「こどもわくわく100えんきっぷ」を発売。小学生が対象のフリーきっぷで、発売額は100円。発売期間は2026年12月18日（金）～2027年1月11日（月・祝）で、利用可能期間は2026年12月25日（金）～2027年1月11日",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "http://matutetu.com/pages/924/",
+      "fetched_at": "2026-12-13T17:58:02.613434+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -143,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-12T19:52:07.926869+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613437+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -156,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-12T19:52:07.926872+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613441+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -169,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-12T19:52:07.926874+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613444+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -182,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-12T19:52:07.926877+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613447+09:00"
     },
     {
       "id": "03a2b2357534b326",
@@ -195,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.sotetsu.co.jp/pressrelease/train/r26-199/",
-      "fetched_at": "2026-12-12T19:52:07.926879+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613450+09:00"
     },
     {
       "id": "960aed8a16b2ffa1",
@@ -208,7 +208,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_kusatsu_santaclaus.pdf",
-      "fetched_at": "2026-12-12T19:52:07.926882+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613453+09:00"
+    },
+    {
+      "id": "04f556722c9a6059",
+      "title": "碓氷号 イマーシブミステリー鉄道ツアー",
+      "date": "2026-12-19",
+      "location": "",
+      "description": "JR東日本びゅうツーリズム＆セールスは、ツアー企画「イマーシブミステリー鉄道『碓氷号への緊急指令』～碓氷峠鉄道文化むらへ迫る危機を阻止せよ～」を開催。開催日は、2026年12月19日（土）。団体臨時列車「特急『碓氷号』」に乗車し、車内や碓氷",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jrview-travel.com/reserve/travelItem/detail?courseNo=26B0258",
+      "fetched_at": "2026-12-13T17:58:02.613455+09:00"
+    },
+    {
+      "id": "ef87a78ca75e2c1c",
+      "title": "385系量産先行車 撮影会ツアー",
+      "date": "2026-12-19",
+      "location": "",
+      "description": "JR東海は、385系量産先行車の撮影会ツアーを開催。撮影会開催日は2026年12月19日（土）で、第1部（8:00頃～11:30頃）、第2部（11:30頃～14:00頃）の2回開催（撮影会は1時間程度）。名古屋駅集合で、名古屋～神領車両区間",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://jr-central.co.jp/news/release/_pdf/000046154.pdf",
+      "fetched_at": "2026-12-13T17:58:02.613458+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -221,7 +247,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-12T19:52:07.926885+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613461+09:00"
     },
     {
       "id": "eaf4b059b17a7703",
@@ -234,7 +260,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-12T19:52:07.926887+09:00"
+      "fetched_at": "2026-12-13T17:58:02.613464+09:00"
+    },
+    {
+      "id": "e8addbad17036f76",
+      "title": "札幌市 子ども交通教室 路面電車編 開催",
+      "date": "2027-01-06",
+      "location": "北海道",
+      "description": "札幌市交通事業振興公社、札幌市交通局は、事前申込制イベントとして、「地下鉄・路面電車 子ども交通教室2027（冬）～路面電車編～」を開催。開催日時は、2027年1月6日（水）～8日（金）の各日12:00～15:30。開催場所は、電車事業所な",
+      "prefecture": "北海道",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.city.sapporo.jp/st/s107/241634.html",
+      "fetched_at": "2026-12-13T17:58:02.613468+09:00"
     }
   ]
 }
