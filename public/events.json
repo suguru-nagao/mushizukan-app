@@ -1,72 +1,7 @@
 {
-  "generated_at": "2026-12-14T18:17:47.686995+09:00",
-  "count": 19,
+  "generated_at": "2026-12-16T00:12:38.395313+09:00",
+  "count": 18,
   "events": [
-    {
-      "id": "1588f53fd6f931fc",
-      "title": "明知鉄道 VIVANT区間フリーきっぷ 発売",
-      "date": "2026-12-14",
-      "location": "",
-      "description": "明知鉄道は、映画「VIVANT」公開を記念して、「『VIVANT』区間フリー切符」を発売。恵那～岩村間のフリーきっぷで、発売額は980円。発売開始日は、2026年12月14日（月）。発売箇所は、恵那駅、岩村駅。発売数は3,000枚。記念品扱",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.aketetsu.co.jp/news/%e3%80%8evivant%e3%80%8f%e3%80%80%e5%8c%ba%e9%96%93%e3%83%95%e3%83%aa%e3%83%bc%e5%88%87%e7%ac%a6%e7%99%ba%e5%a3%b2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-      "fetched_at": "2026-12-14T18:17:47.686873+09:00"
-    },
-    {
-      "id": "f9d05191d82ced2d",
-      "title": "東京臨海高速鉄道 コミックマーケット109 1日乗車券 発売",
-      "date": "2026-12-14",
-      "location": "",
-      "description": "東京臨海高速鉄道は、「コミックマーケット109」の開催を記念して、同イベントのカタログ表紙デザインの「りんかい線1日乗車券」を発売。りんかい線全線が1日乗り放題。大人用のみの発売で、発売額は730円。発売開始日は、2026年12月14日（月",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.twr.co.jp/tabid/101/Default.aspx?itemid=1230&dispmid=860",
-      "fetched_at": "2026-12-14T18:17:47.686889+09:00"
-    },
-    {
-      "id": "4aac16bb32d5fc13",
-      "title": "地下鉄博物館 東西線相互直通運転60周年のあゆみ 特別展 開催",
-      "date": "2026-12-15",
-      "location": "地下鉄博物館",
-      "description": "地下鉄博物館は、特別展「東京メトロ東西線とJR線 相互直通運転60年のあゆみ展 東西線を走ったパープルライン」を開催。開催期間は、2026年12月15日（火）～2027年3月14日（日）。同館企画展示コーナーにて、東西線建設の背景や相互直通",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.tokyometro.jp/news/2026/225696.html",
-      "fetched_at": "2026-12-14T18:17:47.686896+09:00"
-    },
-    {
-      "id": "00d77214c5e8963c",
-      "title": "東海道新幹線 子ども向け ノベルティカード 配布",
-      "date": "2026-12-15",
-      "location": "",
-      "description": "JR東海は、東海道新幹線の子ども連れ利用者を対象に、乗務員よりノベルティカードを配布。配布期間は、2026年12月15日（火）～2027年1月11日（月・祝）。",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://jr-central.co.jp/news/release/_pdf/000046161.pdf",
-      "fetched_at": "2026-12-14T18:17:47.686902+09:00"
-    },
-    {
-      "id": "d8e723b190857f9d",
-      "title": "九州鉄道記念館 時刻表に載らない鉄道企画展 開催",
-      "date": "2026-12-15",
-      "location": "",
-      "description": "九州鉄道記念館は、「時刻表に載らない鉄道企画展」を開催。開催期間は、2026年12月15日（火）～2027年2月16日（火）（最終日は14:00まで）。鉄道フォトライフクリエーターの神谷武志氏による、時刻表に載らない鉄道（森林鉄道、保存鉄道",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "http://www.k-rhm.jp/news/detail.php?id=356",
-      "fetched_at": "2026-12-14T18:17:47.686908+09:00"
-    },
     {
       "id": "9e7fe56a0399854f",
       "title": "京葉線・総武線・武蔵野線 エキタグスタンプラリー",
@@ -78,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/chiba_j/20261207_c01.pdf",
-      "fetched_at": "2026-12-14T18:17:47.686914+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395186+09:00"
     },
     {
       "id": "d8cd9f105cc1f949",
@@ -91,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002510.000095753.html",
-      "fetched_at": "2026-12-14T18:17:47.686920+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395204+09:00"
     },
     {
       "id": "2e555c4f3fc8f342",
@@ -104,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "http://matutetu.com/pages/924/",
-      "fetched_at": "2026-12-14T18:17:47.686931+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395213+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -117,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-14T18:17:47.686938+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395219+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -130,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-14T18:17:47.686944+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395225+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -143,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-14T18:17:47.686949+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395230+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -156,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-14T18:17:47.686955+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395236+09:00"
     },
     {
       "id": "03a2b2357534b326",
@@ -169,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.sotetsu.co.jp/pressrelease/train/r26-199/",
-      "fetched_at": "2026-12-14T18:17:47.686960+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395249+09:00"
     },
     {
       "id": "960aed8a16b2ffa1",
@@ -182,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_kusatsu_santaclaus.pdf",
-      "fetched_at": "2026-12-14T18:17:47.686965+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395256+09:00"
     },
     {
       "id": "04f556722c9a6059",
@@ -195,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jrview-travel.com/reserve/travelItem/detail?courseNo=26B0258",
-      "fetched_at": "2026-12-14T18:17:47.686970+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395262+09:00"
     },
     {
       "id": "ef87a78ca75e2c1c",
@@ -208,7 +143,46 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046154.pdf",
-      "fetched_at": "2026-12-14T18:17:47.686975+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395268+09:00"
+    },
+    {
+      "id": "3a0646080c0a7bbc",
+      "title": "福井鉄道 ふたつの880撮影会",
+      "date": "2026-12-19",
+      "location": "間でのレトラム貸切電車運転も実施",
+      "description": "福井鉄道は、事前申込制イベント「ふたつの880撮影会」を開催。開催日時は、2026年12月19日（土）10:30～12:30頃。開催場所は、北府車両工場周辺。880形のリバイバルカラー（スカーレット塗装）および福鉄カラーを展示し、撮影会を実",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://fukutetsu.jp/newsDetail.php?num=752",
+      "fetched_at": "2026-12-16T00:12:38.395273+09:00"
+    },
+    {
+      "id": "e6c77ea7ae00715e",
+      "title": "北総鉄道 下町めぐりきっぷ 冬季版 発売",
+      "date": "2026-12-19",
+      "location": "",
+      "description": "北総鉄道は、京成電鉄との企画乗車券として、「北総・下町めぐりきっぷ」を発売。北総線全線、京成本線の京成上野～江戸川間、金町線・押上線の全線が、発売当日に限り乗り放題。発売額は、大人1,420円、小児710円。冬季版の発売日は、2026年12",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/dijCacPY.pdf",
+      "fetched_at": "2026-12-16T00:12:38.395279+09:00"
+    },
+    {
+      "id": "6776b788f8dc565b",
+      "title": "高徳線 アンパンマントロッコ クリスマスツアー",
+      "date": "2026-12-19",
+      "location": "",
+      "description": "JR四国は、「アンパンマントロッコクリスマスツアー」を開催。旅行日は、2026年12月19日（土）、20日（日）の各日日帰り。アンパンマントロッコによる団体臨時列車に乗車。運転区間は、高松（9:00～10:00頃発）～徳島（12:00～13",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jr-shikoku.co.jp/03_news/press/assets/2026/09/18/20260918%2002.pdf",
+      "fetched_at": "2026-12-16T00:12:38.395283+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -221,7 +195,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-14T18:17:47.686980+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395288+09:00"
+    },
+    {
+      "id": "c13d5bf22208968f",
+      "title": "鹿島臨海鉄道 新型車両 甲種輸送列車 特別撮影会",
+      "date": "2026-12-20",
+      "location": "",
+      "description": "鹿島臨海鉄道は、新型車両「K1形」の甲種輸送にあわせ、事前申込制の特別撮影会を開催。開催日時は、2026年12月20日（日）8:25～8:40。開催場所は、神栖駅構内。甲種輸送列車の到着シーンを撮影可。その他車両も2～3両を展示予定。参加費",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.rintetsu.co.jp/17577.html",
+      "fetched_at": "2026-12-16T00:12:38.395293+09:00"
     },
     {
       "id": "eaf4b059b17a7703",
@@ -234,7 +221,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-14T18:17:47.686985+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395297+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -247,7 +234,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-14T18:17:47.686991+09:00"
+      "fetched_at": "2026-12-16T00:12:38.395312+09:00"
     }
   ]
 }
