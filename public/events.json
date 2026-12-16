@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T00:12:38.395313+09:00",
-  "count": 18,
+  "generated_at": "2026-12-16T18:24:38.302676+09:00",
+  "count": 21,
   "events": [
     {
       "id": "9e7fe56a0399854f",
@@ -13,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/chiba_j/20261207_c01.pdf",
-      "fetched_at": "2026-12-16T00:12:38.395186+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302598+09:00"
     },
     {
       "id": "d8cd9f105cc1f949",
@@ -26,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://prtimes.jp/main/html/rd/p/000002510.000095753.html",
-      "fetched_at": "2026-12-16T00:12:38.395204+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302606+09:00"
     },
     {
       "id": "2e555c4f3fc8f342",
@@ -39,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "http://matutetu.com/pages/924/",
-      "fetched_at": "2026-12-16T00:12:38.395213+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302610+09:00"
     },
     {
       "id": "4f7e7ec1f04f4c98",
@@ -52,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-16T00:12:38.395219+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302612+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -65,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-16T00:12:38.395225+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302614+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -78,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-16T00:12:38.395230+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302617+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -91,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-16T00:12:38.395236+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302619+09:00"
     },
     {
       "id": "03a2b2357534b326",
@@ -104,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.sotetsu.co.jp/pressrelease/train/r26-199/",
-      "fetched_at": "2026-12-16T00:12:38.395249+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302626+09:00"
     },
     {
       "id": "960aed8a16b2ffa1",
@@ -117,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_kusatsu_santaclaus.pdf",
-      "fetched_at": "2026-12-16T00:12:38.395256+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302630+09:00"
     },
     {
       "id": "04f556722c9a6059",
@@ -130,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jrview-travel.com/reserve/travelItem/detail?courseNo=26B0258",
-      "fetched_at": "2026-12-16T00:12:38.395262+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302633+09:00"
     },
     {
       "id": "ef87a78ca75e2c1c",
@@ -143,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046154.pdf",
-      "fetched_at": "2026-12-16T00:12:38.395268+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302635+09:00"
     },
     {
       "id": "3a0646080c0a7bbc",
@@ -156,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://fukutetsu.jp/newsDetail.php?num=752",
-      "fetched_at": "2026-12-16T00:12:38.395273+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302637+09:00"
     },
     {
       "id": "e6c77ea7ae00715e",
@@ -169,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/dijCacPY.pdf",
-      "fetched_at": "2026-12-16T00:12:38.395279+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302639+09:00"
     },
     {
       "id": "6776b788f8dc565b",
@@ -182,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jr-shikoku.co.jp/03_news/press/assets/2026/09/18/20260918%2002.pdf",
-      "fetched_at": "2026-12-16T00:12:38.395283+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302641+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -195,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-16T00:12:38.395288+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302643+09:00"
     },
     {
       "id": "c13d5bf22208968f",
@@ -208,7 +208,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.rintetsu.co.jp/17577.html",
-      "fetched_at": "2026-12-16T00:12:38.395293+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302645+09:00"
     },
     {
       "id": "eaf4b059b17a7703",
@@ -221,7 +221,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-16T00:12:38.395297+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302647+09:00"
+    },
+    {
+      "id": "c5984f3c0f9a2b1c",
+      "title": "東急 子ども向け 200円東急線・東急バス1日乗り放題パス 発売",
+      "date": "2026-12-23",
+      "location": "",
+      "description": "東急電鉄は、「東急線・東急バス一日乗り放題パス」の小児用を、冬休み期間にあわせ「東急線・東急バスキッズパス」として発売。価格を200円に変更（通常の小児価格560円）。東急線、東急バスが1日乗り放題。発売期間は、2026年12月23日（水）",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
+      "fetched_at": "2026-12-16T18:24:38.302649+09:00"
+    },
+    {
+      "id": "3342066769452a3f",
+      "title": "東急 子ども向け全線100円フリーきっぷ 冬休み 平日発売",
+      "date": "2026-12-23",
+      "location": "",
+      "description": "東急電鉄は、「東急線キッズパス」を、冬休み期間限定で平日にも発売。小児用PASMO限定の1日乗車券で、東急線全線が乗り放題。発売額は100円。対象期間は、2026年12月23日（水）～2027年1月11日（月・祝）。東急線各駅（世田谷線・こ",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
+      "fetched_at": "2026-12-16T18:24:38.302651+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -234,7 +260,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-16T00:12:38.395312+09:00"
+      "fetched_at": "2026-12-16T18:24:38.302654+09:00"
+    },
+    {
+      "id": "ea8ac47a5b001701",
+      "title": "博多駅 ドクターイエロー 出迎え特別観覧エリア 設置",
+      "date": "2027-01-10",
+      "location": "博多駅",
+      "description": "JR西日本は、2027年1月10日（日）開催の「ありがとー！ さよならー！ T5編成体験乗車」での923形「ドクターイエロー」T5編成の運転にあわせ、博多駅のドクターイエロー入線ホームを一時封鎖。あわせて、同ホームに入場可能な「お出迎え 特",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
+      "fetched_at": "2026-12-16T18:24:38.302674+09:00"
     }
   ]
 }
