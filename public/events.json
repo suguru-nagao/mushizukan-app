@@ -1,202 +1,7 @@
 {
-  "generated_at": "2026-12-19T09:02:16.612859+09:00",
-  "count": 24,
+  "generated_at": "2026-12-20T08:41:30.842143+09:00",
+  "count": 11,
   "events": [
-    {
-      "id": "4f7e7ec1f04f4c98",
-      "title": "京王観光 新旧京王5000系 乗り比べツアー",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "京王観光は、「京王電鉄×富士山麓電気鉄道 新旧京王5000系乗り比べツアー」を開催。旅行日は、2026年12月19日（土）の日帰り。集合場所（時間）は新宿駅（9:20）。「Mt.TAKAO」1号（定期列車）貸切車両で高尾山口駅まで乗車後、貸",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-19T09:02:16.612756+09:00"
-    },
-    {
-      "id": "47a005209bfe9d3b",
-      "title": "阪急 大阪梅田 鉄道×SKYフェス",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "阪急電鉄は、「2026 大阪梅田 鉄道×SKYフェス」を開催。開催日時は、2026年12月19日（土）10:00～14:00。開催場所は、大阪梅田駅。踏切渡り方教室、〇×クイズ大会、子ども制服着用記念撮影会、避難はしご体験、ホームの高さ体感",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-19T09:02:16.612771+09:00"
-    },
-    {
-      "id": "311ae29d076dfd23",
-      "title": "東武・やおきん 駄菓子スタンプラリー",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "東武鉄道は、やおきんとのコラボによる「駄菓子スタンプラリー」第3弾を開催。開催期間は、2026年12月19日（土）～2027年1月31日（日）。東武スカイツリーラインのとうきょうスカイツリー～鐘ヶ淵間の各駅、亀戸線各駅に設置のスタンプ（計8",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-19T09:02:16.612778+09:00"
-    },
-    {
-      "id": "6f5a30e2e599c3bd",
-      "title": "いすみ鉄道 親子向け 運転士体験イベント",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "JAF千葉支部は、親子向け事前申込制イベント「JAFデー がんばれ！いすみ鉄道『今日から私も鉄道運転士！』」を開催。開催日は2026年12月19日（土）で、10:00～12:15、13:45～16:00の2回開催。開催場所は、いすみ鉄道大多",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-19T09:02:16.612783+09:00"
-    },
-    {
-      "id": "03a2b2357534b326",
-      "title": "相鉄 2027ゆめきぼ八福スタンプラリー",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "相模鉄道は、「2027ゆめきぼ八福スタンプラリー」を開催。開催期間は、2026年12月19日（土）～2027年2月7日（日）。相鉄線各駅でスタンプ帳を入手しスタート。スタンプの設置箇所は、ゆめが丘、希望ヶ丘、瀬谷の各駅、横浜瀬谷八福神の各寺",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.sotetsu.co.jp/pressrelease/train/r26-199/",
-      "fetched_at": "2026-12-19T09:02:16.612786+09:00"
-    },
-    {
-      "id": "960aed8a16b2ffa1",
-      "title": "草津線 サンタクロース乗車イベント",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "JR西日本は、草津線でクリスマスイベントを開催。開催日は、2026年12月19日（土）。10:00頃～15:00頃、草津～貴生川間の列車6本にサンタクロースが乗車し、子どもにプレゼントを配布。草津駅ではハンドベル演奏、子ども向けイベント（9",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_kusatsu_santaclaus.pdf",
-      "fetched_at": "2026-12-19T09:02:16.612790+09:00"
-    },
-    {
-      "id": "04f556722c9a6059",
-      "title": "碓氷号 イマーシブミステリー鉄道ツアー",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "JR東日本びゅうツーリズム＆セールスは、ツアー企画「イマーシブミステリー鉄道『碓氷号への緊急指令』～碓氷峠鉄道文化むらへ迫る危機を阻止せよ～」を開催。開催日は、2026年12月19日（土）。団体臨時列車「特急『碓氷号』」に乗車し、車内や碓氷",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jrview-travel.com/reserve/travelItem/detail?courseNo=26B0258",
-      "fetched_at": "2026-12-19T09:02:16.612794+09:00"
-    },
-    {
-      "id": "ef87a78ca75e2c1c",
-      "title": "385系量産先行車 撮影会ツアー",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "JR東海は、385系量産先行車の撮影会ツアーを開催。撮影会開催日は2026年12月19日（土）で、第1部（8:00頃～11:30頃）、第2部（11:30頃～14:00頃）の2回開催（撮影会は1時間程度）。名古屋駅集合で、名古屋～神領車両区間",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://jr-central.co.jp/news/release/_pdf/000046154.pdf",
-      "fetched_at": "2026-12-19T09:02:16.612803+09:00"
-    },
-    {
-      "id": "3a0646080c0a7bbc",
-      "title": "福井鉄道 ふたつの880撮影会",
-      "date": "2026-12-19",
-      "location": "間でのレトラム貸切電車運転も実施",
-      "description": "福井鉄道は、事前申込制イベント「ふたつの880撮影会」を開催。開催日時は、2026年12月19日（土）10:30～12:30頃。開催場所は、北府車両工場周辺。880形のリバイバルカラー（スカーレット塗装）および福鉄カラーを展示し、撮影会を実",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://fukutetsu.jp/newsDetail.php?num=752",
-      "fetched_at": "2026-12-19T09:02:16.612807+09:00"
-    },
-    {
-      "id": "e6c77ea7ae00715e",
-      "title": "北総鉄道 下町めぐりきっぷ 冬季版 発売",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "北総鉄道は、京成電鉄との企画乗車券として、「北総・下町めぐりきっぷ」を発売。北総線全線、京成本線の京成上野～江戸川間、金町線・押上線の全線が、発売当日に限り乗り放題。発売額は、大人1,420円、小児710円。冬季版の発売日は、2026年12",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/dijCacPY.pdf",
-      "fetched_at": "2026-12-19T09:02:16.612811+09:00"
-    },
-    {
-      "id": "6776b788f8dc565b",
-      "title": "高徳線 アンパンマントロッコ クリスマスツアー",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "JR四国は、「アンパンマントロッコクリスマスツアー」を開催。旅行日は、2026年12月19日（土）、20日（日）の各日日帰り。アンパンマントロッコによる団体臨時列車に乗車。運転区間は、高松（9:00～10:00頃発）～徳島（12:00～13",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jr-shikoku.co.jp/03_news/press/assets/2026/09/18/20260918%2002.pdf",
-      "fetched_at": "2026-12-19T09:02:16.612815+09:00"
-    },
-    {
-      "id": "366ea08e3538871b",
-      "title": "北総鉄道 1日乗車券 冬季版 発売",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "北総鉄道は、「北総線1日乗車券」を発売。京成高砂～印旛日本医大間が1日乗り放題。発売額は、大人1,000円、小児500円。冬季版の発売日は、2026年12月19日（土）～2027年1月17日（日）の土休日、2026年12月30日（水）、31",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.hokuso-railway.co.jp/topics/detail/66691",
-      "fetched_at": "2026-12-19T09:02:16.612818+09:00"
-    },
-    {
-      "id": "15392b33737d2757",
-      "title": "阿武隈急行 8100形ラストラン企画 車両基地乗車体験・撮影・プレミアムトークツアー",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "ローソンエンタテインメントは、ツアー企画「引退間近の阿武隈急行8100形ラストラン企画！梁川車両基地入換線乗車体験 X 8100形まるごと撮影タイム X 社員によるプレミアムトーク」を開催。旅行日は、2026年12月19日（土）の日帰り。集",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://tour.l-tike.com/package_tour/domestic/event.php?id=1606000",
-      "fetched_at": "2026-12-19T09:02:16.612822+09:00"
-    },
-    {
-      "id": "3673b88e8ec3f3bc",
-      "title": "東葉高速鉄道 年末年始の土休日1日乗車券 発売",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "東葉高速鉄道は、「年末年始の土休日1日乗車券」を発売。発売当日に限り、東葉高速線が1日乗り放題。発売額は、大人900円、小児100円。発売・利用可能日は、2026年12月19日（土）～27日（日）の土休日、30日（水）～2027年1月3日（",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.toyokosoku.co.jp/information/otoku/17014.html",
-      "fetched_at": "2026-12-19T09:02:16.612825+09:00"
-    },
-    {
-      "id": "dca4b16e50424640",
-      "title": "多摩都市モノレール たまモノこどもワンデーパス 発売",
-      "date": "2026-12-19",
-      "location": "",
-      "description": "多摩都市モノレールは、「たまモノこどもワンデーパス」を発売。小学生向けの多摩モノレール線1日乗車券で、発売額は200円。発売期間は、2026年12月19日（土）～2027年2月28日（日）。発行日当日限り有効。発売箇所は、多摩モノレール全駅",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "http://www.tama-monorail.co.jp/2026/12/news-6750.html",
-      "fetched_at": "2026-12-19T09:02:16.612828+09:00"
-    },
     {
       "id": "1d992113a5580d16",
       "title": "水間鉄道 子ども向け 電車運転体験会",
@@ -208,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-19T09:02:16.612831+09:00"
+      "fetched_at": "2026-12-20T08:41:30.842098+09:00"
     },
     {
       "id": "c13d5bf22208968f",
@@ -221,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.rintetsu.co.jp/17577.html",
-      "fetched_at": "2026-12-19T09:02:16.612834+09:00"
+      "fetched_at": "2026-12-20T08:41:30.842107+09:00"
     },
     {
       "id": "bd46018df8b20f3b",
@@ -234,7 +39,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/10/30/26-10-30bluekeizoku.pdf",
-      "fetched_at": "2026-12-19T09:02:16.612838+09:00"
+      "fetched_at": "2026-12-20T08:41:30.842111+09:00"
+    },
+    {
+      "id": "f7dd751497d814b3",
+      "title": "いすみ鉄道・小湊鉄道 運転体験ツアー",
+      "date": "2026-12-20",
+      "location": "",
+      "description": "ディーゼルラボは、ツアー企画「小湊鐵道×いすみ鉄道 コラボ運転体験 運転初め！」を開催。旅行日は、2026年12月20日（日）の日帰り。集合場所（時間）は五井駅（8:15）で、解散場所（到着時間）は大原駅（16:50）。小湊鉄道、いすみ鉄道",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.zenryo-marupay.com/marupay/event/select-item/E2610290012?shop_code=000359&key=cENaWZCz2U",
+      "fetched_at": "2026-12-20T08:41:30.842115+09:00"
     },
     {
       "id": "eaf4b059b17a7703",
@@ -247,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-19T09:02:16.612841+09:00"
+      "fetched_at": "2026-12-20T08:41:30.842117+09:00"
     },
     {
       "id": "c5984f3c0f9a2b1c",
@@ -260,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-19T09:02:16.612844+09:00"
+      "fetched_at": "2026-12-20T08:41:30.842121+09:00"
     },
     {
       "id": "3342066769452a3f",
@@ -273,7 +91,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-19T09:02:16.612847+09:00"
+      "fetched_at": "2026-12-20T08:41:30.842123+09:00"
+    },
+    {
+      "id": "355de2c192de2502",
+      "title": "JR九州 こどもぼうけんきっぷ利用者向け トレーディングカード 配布",
+      "date": "2026-12-24",
+      "location": "",
+      "description": "JR九州大分支社は、「こどもぼうけんきっぷ」利用者向けに、オリジナル記念カード「のって！あつめて！ぼうけんトレカ」を配布。配布期間は、2026年12月24日（木）～2027年1月31日（日）。配布箇所は、中津、亀川、別府、大分、佐伯、由布院",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jrkyushu.co.jp/byarea/ooita/info/__icsFiles/afieldfile/2026/12/10/261211oita_kodomobokenkippu.pdf",
+      "fetched_at": "2026-12-20T08:41:30.842130+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -286,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-19T09:02:16.612851+09:00"
+      "fetched_at": "2026-12-20T08:41:30.842135+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -299,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-19T09:02:16.612855+09:00"
+      "fetched_at": "2026-12-20T08:41:30.842138+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -312,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-19T09:02:16.612858+09:00"
+      "fetched_at": "2026-12-20T08:41:30.842141+09:00"
     }
   ]
 }
