@@ -1,46 +1,7 @@
 {
-  "generated_at": "2026-12-18T09:06:12.403451+09:00",
-  "count": 26,
+  "generated_at": "2026-12-19T09:02:16.612859+09:00",
+  "count": 24,
   "events": [
-    {
-      "id": "9e7fe56a0399854f",
-      "title": "京葉線・総武線・武蔵野線 エキタグスタンプラリー",
-      "date": "2026-12-18",
-      "location": "",
-      "description": "JR東日本は、「京葉線・総武線・武蔵野線エキタグスタンプラリー」を開催。開催期間は、2026年12月18日（金）～2027年3月22日（月・祝）。スマートフォンアプリ「エキタグ」を使用。対象スポットは、京葉線八丁堀～千葉みなと間、総武線市川",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jreast.co.jp/press/2026/chiba_j/20261207_c01.pdf",
-      "fetched_at": "2026-12-18T09:06:12.403313+09:00"
-    },
-    {
-      "id": "d8cd9f105cc1f949",
-      "title": "京都鉄道博物館 VR館 開業",
-      "date": "2026-12-18",
-      "location": "京都鉄道博物館",
-      "description": "京都鉄道博物館は、VR館「京都鉄道博物館 Presents 時空列車研究所 みらいスター 京都発→京都行」を開業。開業日は、2026年12月18日（金）。「時空列車」に乗車し、京都の過去・現在・ミライをVRで旅する体験型コンテンツで、1回約",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://prtimes.jp/main/html/rd/p/000002510.000095753.html",
-      "fetched_at": "2026-12-18T09:06:12.403331+09:00"
-    },
-    {
-      "id": "2e555c4f3fc8f342",
-      "title": "松浦鉄道 子ども100円フリーきっぷ 発売",
-      "date": "2026-12-18",
-      "location": "",
-      "description": "松浦鉄道は、「こどもわくわく100えんきっぷ」を発売。小学生が対象のフリーきっぷで、発売額は100円。発売期間は2026年12月18日（金）～2027年1月11日（月・祝）で、利用可能期間は2026年12月25日（金）～2027年1月11日",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "http://matutetu.com/pages/924/",
-      "fetched_at": "2026-12-18T09:06:12.403337+09:00"
-    },
     {
       "id": "4f7e7ec1f04f4c98",
       "title": "京王観光 新旧京王5000系 乗り比べツアー",
@@ -52,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keio-kanko.co.jp/topics/news/20261120.html",
-      "fetched_at": "2026-12-18T09:06:12.403343+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612756+09:00"
     },
     {
       "id": "47a005209bfe9d3b",
@@ -65,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hankyu.co.jp/topics/detail/014178.html#num05",
-      "fetched_at": "2026-12-18T09:06:12.403348+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612771+09:00"
     },
     {
       "id": "311ae29d076dfd23",
@@ -78,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tobu.co.jp/file.jsp?id=130478",
-      "fetched_at": "2026-12-18T09:06:12.403354+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612778+09:00"
     },
     {
       "id": "6f5a30e2e599c3bd",
@@ -91,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://isumirail.co.jp/blog/archives/11779",
-      "fetched_at": "2026-12-18T09:06:12.403359+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612783+09:00"
     },
     {
       "id": "03a2b2357534b326",
@@ -104,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.sotetsu.co.jp/pressrelease/train/r26-199/",
-      "fetched_at": "2026-12-18T09:06:12.403370+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612786+09:00"
     },
     {
       "id": "960aed8a16b2ffa1",
@@ -117,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_kusatsu_santaclaus.pdf",
-      "fetched_at": "2026-12-18T09:06:12.403375+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612790+09:00"
     },
     {
       "id": "04f556722c9a6059",
@@ -130,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jrview-travel.com/reserve/travelItem/detail?courseNo=26B0258",
-      "fetched_at": "2026-12-18T09:06:12.403381+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612794+09:00"
     },
     {
       "id": "ef87a78ca75e2c1c",
@@ -143,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046154.pdf",
-      "fetched_at": "2026-12-18T09:06:12.403385+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612803+09:00"
     },
     {
       "id": "3a0646080c0a7bbc",
@@ -156,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://fukutetsu.jp/newsDetail.php?num=752",
-      "fetched_at": "2026-12-18T09:06:12.403389+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612807+09:00"
     },
     {
       "id": "e6c77ea7ae00715e",
@@ -169,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/dijCacPY.pdf",
-      "fetched_at": "2026-12-18T09:06:12.403394+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612811+09:00"
     },
     {
       "id": "6776b788f8dc565b",
@@ -182,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jr-shikoku.co.jp/03_news/press/assets/2026/09/18/20260918%2002.pdf",
-      "fetched_at": "2026-12-18T09:06:12.403398+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612815+09:00"
     },
     {
       "id": "366ea08e3538871b",
@@ -195,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hokuso-railway.co.jp/topics/detail/66691",
-      "fetched_at": "2026-12-18T09:06:12.403402+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612818+09:00"
     },
     {
       "id": "15392b33737d2757",
@@ -208,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://tour.l-tike.com/package_tour/domestic/event.php?id=1606000",
-      "fetched_at": "2026-12-18T09:06:12.403406+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612822+09:00"
     },
     {
       "id": "3673b88e8ec3f3bc",
@@ -221,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.toyokosoku.co.jp/information/otoku/17014.html",
-      "fetched_at": "2026-12-18T09:06:12.403410+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612825+09:00"
     },
     {
       "id": "dca4b16e50424640",
@@ -234,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "http://www.tama-monorail.co.jp/2026/12/news-6750.html",
-      "fetched_at": "2026-12-18T09:06:12.403415+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612828+09:00"
     },
     {
       "id": "1d992113a5580d16",
@@ -247,7 +208,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-18T09:06:12.403419+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612831+09:00"
     },
     {
       "id": "c13d5bf22208968f",
@@ -260,7 +221,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.rintetsu.co.jp/17577.html",
-      "fetched_at": "2026-12-18T09:06:12.403423+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612834+09:00"
+    },
+    {
+      "id": "bd46018df8b20f3b",
+      "title": "名鉄 ブルーミュースカイ 築港線ダイヤモンドクロッシング通過ツアー",
+      "date": "2026-12-20",
+      "location": "",
+      "description": "名古屋鉄道、名鉄観光バスは、2000系「ブルーミュースカイ」の運転継続を記念して、ツアー企画「2000系ブルーミュースカイでダイヤモンドクロッシング＆内海にバス大集結 in クリスマス」を開催。旅行日は、2026年12月20日（日）の日帰り",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/10/30/26-10-30bluekeizoku.pdf",
+      "fetched_at": "2026-12-19T09:02:16.612838+09:00"
     },
     {
       "id": "eaf4b059b17a7703",
@@ -273,7 +247,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-18T09:06:12.403427+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612841+09:00"
     },
     {
       "id": "c5984f3c0f9a2b1c",
@@ -286,7 +260,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-18T09:06:12.403431+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612844+09:00"
     },
     {
       "id": "3342066769452a3f",
@@ -299,7 +273,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-18T09:06:12.403435+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612847+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -312,7 +286,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-18T09:06:12.403440+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612851+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -325,7 +299,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-18T09:06:12.403444+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612855+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -338,7 +312,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-18T09:06:12.403450+09:00"
+      "fetched_at": "2026-12-19T09:02:16.612858+09:00"
     }
   ]
 }
