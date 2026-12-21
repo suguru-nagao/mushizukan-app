@@ -1,59 +1,7 @@
 {
-  "generated_at": "2026-12-20T08:41:30.842143+09:00",
-  "count": 11,
+  "generated_at": "2026-12-21T09:05:15.114857+09:00",
+  "count": 9,
   "events": [
-    {
-      "id": "1d992113a5580d16",
-      "title": "水間鉄道 子ども向け 電車運転体験会",
-      "date": "2026-12-20",
-      "location": "",
-      "description": "水間鉄道は、事前申込制イベント「冬休みこども電車運転体験」を開催。開催日は2026年12月20日（日）で、午前の部（10:00～）、午後の部（13:15～）の2回開催。集合場所は、水間観音駅。水間車庫にて、車両の運転体験（車庫線約100メー",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.suitetsu.com/event/20261220fuyuyasumikodomo_unntentaiken.pdf",
-      "fetched_at": "2026-12-20T08:41:30.842098+09:00"
-    },
-    {
-      "id": "c13d5bf22208968f",
-      "title": "鹿島臨海鉄道 新型車両 甲種輸送列車 特別撮影会",
-      "date": "2026-12-20",
-      "location": "",
-      "description": "鹿島臨海鉄道は、新型車両「K1形」の甲種輸送にあわせ、事前申込制の特別撮影会を開催。開催日時は、2026年12月20日（日）8:25～8:40。開催場所は、神栖駅構内。甲種輸送列車の到着シーンを撮影可。その他車両も2～3両を展示予定。参加費",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.rintetsu.co.jp/17577.html",
-      "fetched_at": "2026-12-20T08:41:30.842107+09:00"
-    },
-    {
-      "id": "bd46018df8b20f3b",
-      "title": "名鉄 ブルーミュースカイ 築港線ダイヤモンドクロッシング通過ツアー",
-      "date": "2026-12-20",
-      "location": "",
-      "description": "名古屋鉄道、名鉄観光バスは、2000系「ブルーミュースカイ」の運転継続を記念して、ツアー企画「2000系ブルーミュースカイでダイヤモンドクロッシング＆内海にバス大集結 in クリスマス」を開催。旅行日は、2026年12月20日（日）の日帰り",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/10/30/26-10-30bluekeizoku.pdf",
-      "fetched_at": "2026-12-20T08:41:30.842111+09:00"
-    },
-    {
-      "id": "f7dd751497d814b3",
-      "title": "いすみ鉄道・小湊鉄道 運転体験ツアー",
-      "date": "2026-12-20",
-      "location": "",
-      "description": "ディーゼルラボは、ツアー企画「小湊鐵道×いすみ鉄道 コラボ運転体験 運転初め！」を開催。旅行日は、2026年12月20日（日）の日帰り。集合場所（時間）は五井駅（8:15）で、解散場所（到着時間）は大原駅（16:50）。小湊鉄道、いすみ鉄道",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.zenryo-marupay.com/marupay/event/select-item/E2610290012?shop_code=000359&key=cENaWZCz2U",
-      "fetched_at": "2026-12-20T08:41:30.842115+09:00"
-    },
     {
       "id": "eaf4b059b17a7703",
       "title": "博多南駅前ビル 500系・ドクターイエローパネル展",
@@ -65,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-20T08:41:30.842117+09:00"
+      "fetched_at": "2026-12-21T09:05:15.114784+09:00"
     },
     {
       "id": "c5984f3c0f9a2b1c",
@@ -78,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-20T08:41:30.842121+09:00"
+      "fetched_at": "2026-12-21T09:05:15.114799+09:00"
     },
     {
       "id": "3342066769452a3f",
@@ -91,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-20T08:41:30.842123+09:00"
+      "fetched_at": "2026-12-21T09:05:15.114805+09:00"
     },
     {
       "id": "355de2c192de2502",
@@ -104,7 +52,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jrkyushu.co.jp/byarea/ooita/info/__icsFiles/afieldfile/2026/12/10/261211oita_kodomobokenkippu.pdf",
-      "fetched_at": "2026-12-20T08:41:30.842130+09:00"
+      "fetched_at": "2026-12-21T09:05:15.114812+09:00"
+    },
+    {
+      "id": "1a22d96d0e2b10fd",
+      "title": "高松琴平電気鉄道 滝宮駅 駅舎開業100周年記念イベント",
+      "date": "2026-12-26",
+      "location": "滝宮駅",
+      "description": "高松琴平電気鉄道は、「滝宮駅舎開業100周年記念イベント」を開催。開催日時は、2026年12月26日（土）10:00～15:00。開催場所は、滝宮駅、綾川町役場。入場無料。滝宮駅にて、2000形を使用した運転士・車掌体験（小学生以下限定・無",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.kotoden.co.jp/publichtm/kotoden/new/2026/2026takinomiya/index.html",
+      "fetched_at": "2026-12-21T09:05:15.114818+09:00"
+    },
+    {
+      "id": "40843d711dc73f9b",
+      "title": "江ノ島電鉄 純金製 鉄道・バス2年間乗り放題フリーきっぷ 申込受付",
+      "date": "2027-01-01",
+      "location": "",
+      "description": "江ノ島電鉄は、「江ノ電 鉄道開業125周年・バス開業100周年記念純金フリーきっぷ」を発売。江ノ島電鉄線鉄道乗り放題、江ノ電バス全線（高速バスなど除く）乗り放題の2種類で、いずれも純金製。2027年4月1日（木）～2029年3月31日（土）",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.enoden.co.jp/wp/wp-content/uploads/2026/12/20261218_train_web.pdf",
+      "fetched_at": "2026-12-21T09:05:15.114825+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -117,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-20T08:41:30.842135+09:00"
+      "fetched_at": "2026-12-21T09:05:15.114835+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -130,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-20T08:41:30.842138+09:00"
+      "fetched_at": "2026-12-21T09:05:15.114847+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -143,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-20T08:41:30.842141+09:00"
+      "fetched_at": "2026-12-21T09:05:15.114853+09:00"
     }
   ]
 }
