@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T09:05:15.114857+09:00",
-  "count": 9,
+  "generated_at": "2026-12-22T11:31:06.768443+09:00",
+  "count": 11,
   "events": [
     {
       "id": "eaf4b059b17a7703",
@@ -13,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-21T09:05:15.114784+09:00"
+      "fetched_at": "2026-12-22T11:31:06.768394+09:00"
     },
     {
       "id": "c5984f3c0f9a2b1c",
@@ -26,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-21T09:05:15.114799+09:00"
+      "fetched_at": "2026-12-22T11:31:06.768404+09:00"
     },
     {
       "id": "3342066769452a3f",
@@ -39,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-21T09:05:15.114805+09:00"
+      "fetched_at": "2026-12-22T11:31:06.768408+09:00"
     },
     {
       "id": "355de2c192de2502",
@@ -52,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jrkyushu.co.jp/byarea/ooita/info/__icsFiles/afieldfile/2026/12/10/261211oita_kodomobokenkippu.pdf",
-      "fetched_at": "2026-12-21T09:05:15.114812+09:00"
+      "fetched_at": "2026-12-22T11:31:06.768411+09:00"
     },
     {
       "id": "1a22d96d0e2b10fd",
@@ -65,7 +65,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.kotoden.co.jp/publichtm/kotoden/new/2026/2026takinomiya/index.html",
-      "fetched_at": "2026-12-21T09:05:15.114818+09:00"
+      "fetched_at": "2026-12-22T11:31:06.768415+09:00"
+    },
+    {
+      "id": "41ed7e1700ec22a2",
+      "title": "しなの鉄道 小諸駅 115系 本線上運転体験会",
+      "date": "2026-12-26",
+      "location": "小諸駅",
+      "description": "しなの鉄道は、事前申込制イベントとして、115系の運転体験を開催。開催日時は、2026年12月26日（土）、2027年1月23日（土）、2月27日（土）の各日23:00～翌4:30。開催場所は、小諸駅構内。事前講習の後、本線上での115系運",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.shinanorailway.co.jp/news/2026/11/11232.php",
+      "fetched_at": "2026-12-22T11:31:06.768417+09:00"
+    },
+    {
+      "id": "008c7fca30594b10",
+      "title": "山形鉄道 YR888号 ラストラン列車ツアー",
+      "date": "2026-12-26",
+      "location": "",
+      "description": "やまがたアルカディア観光局は、山形鉄道フラワー長井線で「YR888号 ラストラン列車ツアー」を開催。旅行日は、2026年12月26日（土）の日帰り。集合場所（時間）は赤湯駅（11:00）。YR888号による特別臨時列車に乗車。乗車区間は、赤",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://flower-liner.jp/topics/261226/",
+      "fetched_at": "2026-12-22T11:31:06.768421+09:00"
     },
     {
       "id": "40843d711dc73f9b",
@@ -78,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.enoden.co.jp/wp/wp-content/uploads/2026/12/20261218_train_web.pdf",
-      "fetched_at": "2026-12-21T09:05:15.114825+09:00"
+      "fetched_at": "2026-12-22T11:31:06.768429+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -91,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-21T09:05:15.114835+09:00"
+      "fetched_at": "2026-12-22T11:31:06.768434+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -104,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-21T09:05:15.114847+09:00"
+      "fetched_at": "2026-12-22T11:31:06.768437+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -117,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-21T09:05:15.114853+09:00"
+      "fetched_at": "2026-12-22T11:31:06.768441+09:00"
     }
   ]
 }
