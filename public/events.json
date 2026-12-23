@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T11:31:06.768443+09:00",
-  "count": 11,
+  "generated_at": "2026-12-23T09:56:57.414306+09:00",
+  "count": 12,
   "events": [
     {
       "id": "eaf4b059b17a7703",
@@ -13,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-22T11:31:06.768394+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414212+09:00"
     },
     {
       "id": "c5984f3c0f9a2b1c",
@@ -26,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-22T11:31:06.768404+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414247+09:00"
     },
     {
       "id": "3342066769452a3f",
@@ -39,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-22T11:31:06.768408+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414256+09:00"
     },
     {
       "id": "355de2c192de2502",
@@ -52,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jrkyushu.co.jp/byarea/ooita/info/__icsFiles/afieldfile/2026/12/10/261211oita_kodomobokenkippu.pdf",
-      "fetched_at": "2026-12-22T11:31:06.768411+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414262+09:00"
     },
     {
       "id": "1a22d96d0e2b10fd",
@@ -65,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.kotoden.co.jp/publichtm/kotoden/new/2026/2026takinomiya/index.html",
-      "fetched_at": "2026-12-22T11:31:06.768415+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414270+09:00"
     },
     {
       "id": "41ed7e1700ec22a2",
@@ -78,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.shinanorailway.co.jp/news/2026/11/11232.php",
-      "fetched_at": "2026-12-22T11:31:06.768417+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414274+09:00"
     },
     {
       "id": "008c7fca30594b10",
@@ -91,7 +91,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://flower-liner.jp/topics/261226/",
-      "fetched_at": "2026-12-22T11:31:06.768421+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414278+09:00"
+    },
+    {
+      "id": "0c4522883edec883",
+      "title": "西武 池袋駅 ナイトステーションツアー",
+      "date": "2026-12-27",
+      "location": "池袋駅",
+      "description": "西武鉄道は、事前申込制企画「池袋駅ナイトステーションツアー」を開催。開催日時は、2026年12月27日（日）0:00～5:00頃。開催場所は、池袋駅。同駅1階改札内特急ホームにて、0:00～0:10に受付。構内でのレールスター乗車体験、運転",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.seiburailway.jp/file.jsp?id=29019",
+      "fetched_at": "2026-12-23T09:56:57.414286+09:00"
     },
     {
       "id": "40843d711dc73f9b",
@@ -104,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.enoden.co.jp/wp/wp-content/uploads/2026/12/20261218_train_web.pdf",
-      "fetched_at": "2026-12-22T11:31:06.768429+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414291+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -117,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-22T11:31:06.768434+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414296+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -130,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-22T11:31:06.768437+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414300+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -143,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-22T11:31:06.768441+09:00"
+      "fetched_at": "2026-12-23T09:56:57.414304+09:00"
     }
   ]
 }
