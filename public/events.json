@@ -1,46 +1,7 @@
 {
-  "generated_at": "2026-12-23T09:56:57.414306+09:00",
+  "generated_at": "2026-12-24T10:03:44.477142+09:00",
   "count": 12,
   "events": [
-    {
-      "id": "eaf4b059b17a7703",
-      "title": "博多南駅前ビル 500系・ドクターイエローパネル展",
-      "date": "2026-12-23",
-      "location": "博多南駅",
-      "description": "JR西日本は、博多南駅前ビル「ナカイチ」にて、ドクターイエロー・500系引退記念企画の一環として、パネル展示イベントを開催。開催期間は、2026年12月23日（水）～2027年1月5日（火）。ドクターイエローおよび500系の紹介、メッセージ",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_doctoryellow%26500_kikaku.pdf",
-      "fetched_at": "2026-12-23T09:56:57.414212+09:00"
-    },
-    {
-      "id": "c5984f3c0f9a2b1c",
-      "title": "東急 子ども向け 200円東急線・東急バス1日乗り放題パス 発売",
-      "date": "2026-12-23",
-      "location": "",
-      "description": "東急電鉄は、「東急線・東急バス一日乗り放題パス」の小児用を、冬休み期間にあわせ「東急線・東急バスキッズパス」として発売。価格を200円に変更（通常の小児価格560円）。東急線、東急バスが1日乗り放題。発売期間は、2026年12月23日（水）",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-23T09:56:57.414247+09:00"
-    },
-    {
-      "id": "3342066769452a3f",
-      "title": "東急 子ども向け全線100円フリーきっぷ 冬休み 平日発売",
-      "date": "2026-12-23",
-      "location": "",
-      "description": "東急電鉄は、「東急線キッズパス」を、冬休み期間限定で平日にも発売。小児用PASMO限定の1日乗車券で、東急線全線が乗り放題。発売額は100円。対象期間は、2026年12月23日（水）～2027年1月11日（月・祝）。東急線各駅（世田谷線・こ",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.tokyu.co.jp/company/information/detail/62801.html",
-      "fetched_at": "2026-12-23T09:56:57.414256+09:00"
-    },
     {
       "id": "355de2c192de2502",
       "title": "JR九州 こどもぼうけんきっぷ利用者向け トレーディングカード 配布",
@@ -52,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jrkyushu.co.jp/byarea/ooita/info/__icsFiles/afieldfile/2026/12/10/261211oita_kodomobokenkippu.pdf",
-      "fetched_at": "2026-12-23T09:56:57.414262+09:00"
+      "fetched_at": "2026-12-24T10:03:44.477061+09:00"
     },
     {
       "id": "1a22d96d0e2b10fd",
@@ -65,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.kotoden.co.jp/publichtm/kotoden/new/2026/2026takinomiya/index.html",
-      "fetched_at": "2026-12-23T09:56:57.414270+09:00"
+      "fetched_at": "2026-12-24T10:03:44.477075+09:00"
     },
     {
       "id": "41ed7e1700ec22a2",
@@ -78,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.shinanorailway.co.jp/news/2026/11/11232.php",
-      "fetched_at": "2026-12-23T09:56:57.414274+09:00"
+      "fetched_at": "2026-12-24T10:03:44.477082+09:00"
     },
     {
       "id": "008c7fca30594b10",
@@ -91,7 +52,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://flower-liner.jp/topics/261226/",
-      "fetched_at": "2026-12-23T09:56:57.414278+09:00"
+      "fetched_at": "2026-12-24T10:03:44.477088+09:00"
+    },
+    {
+      "id": "8acb6cb68f648cd0",
+      "title": "銚子電気鉄道 てつりょー放送記念乗車券 発売",
+      "date": "2026-12-26",
+      "location": "",
+      "description": "銚子電気鉄道は、TVアニメ「てつりょー！」の放送記念乗車券を発売。発売額は1,570円で、発売開始日時は2026年12月26日（土）9:00。発売箇所は、仲ノ町駅。",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.choshi-dentetsu.jp/news/8325/",
+      "fetched_at": "2026-12-24T10:03:44.477094+09:00"
     },
     {
       "id": "0c4522883edec883",
@@ -104,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.seiburailway.jp/file.jsp?id=29019",
-      "fetched_at": "2026-12-23T09:56:57.414286+09:00"
+      "fetched_at": "2026-12-24T10:03:44.477100+09:00"
     },
     {
       "id": "40843d711dc73f9b",
@@ -117,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.enoden.co.jp/wp/wp-content/uploads/2026/12/20261218_train_web.pdf",
-      "fetched_at": "2026-12-23T09:56:57.414291+09:00"
+      "fetched_at": "2026-12-24T10:03:44.477107+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -130,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-23T09:56:57.414296+09:00"
+      "fetched_at": "2026-12-24T10:03:44.477120+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -143,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-23T09:56:57.414300+09:00"
+      "fetched_at": "2026-12-24T10:03:44.477128+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -156,7 +130,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-23T09:56:57.414304+09:00"
+      "fetched_at": "2026-12-24T10:03:44.477133+09:00"
+    },
+    {
+      "id": "f663d30b8b66b665",
+      "title": "懐かしのぐんま鉄道スタンプラリー",
+      "date": "2027-01-15",
+      "location": "",
+      "description": "JR東日本群馬事業本部などは、「懐かしのぐんま鉄道スタンプラリー～5 つの記憶を集める鉄路の旅～」を開催。デジタル駅スタンプアプリ「エキタグ」によるスタンプラリーで、開催期間は2027年1月15日（金）～3月31日（水）。スタンプラリー対象",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.jreast.co.jp/press/2026/gunma_j/20261223_g01.pdf",
+      "fetched_at": "2026-12-24T10:03:44.477136+09:00"
+    },
+    {
+      "id": "e74afaa249a979b5",
+      "title": "岐阜駅 開業140周年イベント",
+      "date": "2027-01-23",
+      "location": "岐阜駅",
+      "description": "JR東海は、岐阜駅開業140周年キャンペーンの一環として、岐阜駅で記念イベントを開催。2027年1月23日（土）は、10:00～16:00頃にクイズラリー、子ども制服着用体験、11:00～・14:00～にクイズ大会を実施。また、24日（日）",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://jr-central.co.jp/news/release/_pdf/000046283.pdf",
+      "fetched_at": "2026-12-24T10:03:44.477140+09:00"
     }
   ]
 }
