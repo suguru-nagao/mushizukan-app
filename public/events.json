@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-24T10:03:44.477142+09:00",
-  "count": 12,
+  "generated_at": "2026-12-25T10:00:41.579705+09:00",
+  "count": 13,
   "events": [
-    {
-      "id": "355de2c192de2502",
-      "title": "JR九州 こどもぼうけんきっぷ利用者向け トレーディングカード 配布",
-      "date": "2026-12-24",
-      "location": "",
-      "description": "JR九州大分支社は、「こどもぼうけんきっぷ」利用者向けに、オリジナル記念カード「のって！あつめて！ぼうけんトレカ」を配布。配布期間は、2026年12月24日（木）～2027年1月31日（日）。配布箇所は、中津、亀川、別府、大分、佐伯、由布院",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.jrkyushu.co.jp/byarea/ooita/info/__icsFiles/afieldfile/2026/12/10/261211oita_kodomobokenkippu.pdf",
-      "fetched_at": "2026-12-24T10:03:44.477061+09:00"
-    },
     {
       "id": "1a22d96d0e2b10fd",
       "title": "高松琴平電気鉄道 滝宮駅 駅舎開業100周年記念イベント",
@@ -26,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.kotoden.co.jp/publichtm/kotoden/new/2026/2026takinomiya/index.html",
-      "fetched_at": "2026-12-24T10:03:44.477075+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579651+09:00"
     },
     {
       "id": "41ed7e1700ec22a2",
@@ -39,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.shinanorailway.co.jp/news/2026/11/11232.php",
-      "fetched_at": "2026-12-24T10:03:44.477082+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579661+09:00"
     },
     {
       "id": "008c7fca30594b10",
@@ -52,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://flower-liner.jp/topics/261226/",
-      "fetched_at": "2026-12-24T10:03:44.477088+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579668+09:00"
     },
     {
       "id": "8acb6cb68f648cd0",
@@ -65,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.choshi-dentetsu.jp/news/8325/",
-      "fetched_at": "2026-12-24T10:03:44.477094+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579673+09:00"
     },
     {
       "id": "0c4522883edec883",
@@ -78,7 +65,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.seiburailway.jp/file.jsp?id=29019",
-      "fetched_at": "2026-12-24T10:03:44.477100+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579675+09:00"
+    },
+    {
+      "id": "8f90083d44b05ac3",
+      "title": "九州鉄道記念館 SL59634号 すす払い 開催",
+      "date": "2026-12-28",
+      "location": "",
+      "description": "九州鉄道記念館は、SL展示車両、59634号のすす払いを開催。開催日時は、、2026年12月28日（月）11:00～。1時間程度実施。子どもを対象に参加者を募集。小学生以下が対象で、低年齢の子どもは要保護者同伴。募集人数は先着10人。入館料",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "http://www.k-rhm.jp/news/detail.php?id=357",
+      "fetched_at": "2026-12-25T10:00:41.579678+09:00"
     },
     {
       "id": "40843d711dc73f9b",
@@ -91,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.enoden.co.jp/wp/wp-content/uploads/2026/12/20261218_train_web.pdf",
-      "fetched_at": "2026-12-24T10:03:44.477107+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579681+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -104,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-24T10:03:44.477120+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579688+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -117,7 +117,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-24T10:03:44.477128+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579693+09:00"
+    },
+    {
+      "id": "ff49bea1e1bbee4e",
+      "title": "京福電気鉄道 髭切・膝丸公開記念フリーきっぷ 発売",
+      "date": "2027-01-08",
+      "location": "",
+      "description": "京福電気鉄道は、第61回「京の冬の旅」開催にあわせ、「兄弟刀『髭切・膝丸』公開記念 嵐電1日フリーきっぷ」を発売。嵐電1日フリーきっぷと、A5サイズクリアファイルのセットで、発売額は1,000円。発売期間は、2027年1月8日（金）～3月1",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.keifuku.co.jp/cms/wp-content/uploads/2c2272e5d87ac54eda5805fe3cdd3fa6.pdf",
+      "fetched_at": "2026-12-25T10:00:41.579696+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -130,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-24T10:03:44.477133+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579699+09:00"
     },
     {
       "id": "f663d30b8b66b665",
@@ -143,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/gunma_j/20261223_g01.pdf",
-      "fetched_at": "2026-12-24T10:03:44.477136+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579701+09:00"
     },
     {
       "id": "e74afaa249a979b5",
@@ -156,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046283.pdf",
-      "fetched_at": "2026-12-24T10:03:44.477140+09:00"
+      "fetched_at": "2026-12-25T10:00:41.579704+09:00"
     }
   ]
 }
