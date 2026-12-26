@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:00:41.579705+09:00",
-  "count": 13,
+  "generated_at": "2026-12-26T09:47:59.545957+09:00",
+  "count": 17,
   "events": [
     {
       "id": "1a22d96d0e2b10fd",
@@ -13,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.kotoden.co.jp/publichtm/kotoden/new/2026/2026takinomiya/index.html",
-      "fetched_at": "2026-12-25T10:00:41.579651+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545844+09:00"
     },
     {
       "id": "41ed7e1700ec22a2",
@@ -26,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.shinanorailway.co.jp/news/2026/11/11232.php",
-      "fetched_at": "2026-12-25T10:00:41.579661+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545859+09:00"
     },
     {
       "id": "008c7fca30594b10",
@@ -39,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://flower-liner.jp/topics/261226/",
-      "fetched_at": "2026-12-25T10:00:41.579668+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545866+09:00"
     },
     {
       "id": "8acb6cb68f648cd0",
@@ -52,7 +52,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.choshi-dentetsu.jp/news/8325/",
-      "fetched_at": "2026-12-25T10:00:41.579673+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545872+09:00"
+    },
+    {
+      "id": "3f9e72041a1c9842",
+      "title": "小田急箱根 100形 車内写真展 第2弾",
+      "date": "2026-12-26",
+      "location": "",
+      "description": "小田急箱根は、100形の引退記念企画第5弾として、車内写真展第2弾「箱根山にささげた日々」を開催。100形104・106・108号の車内窓上に、大橋史明氏の作品34点を展示。掲出期間は、2026年12月26日（土）～2027年5月下旬。",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.hakonenavi.jp/_wp/wp-content/uploads/2026/12/c20bd3f81b27e8fed4d695f08ffe13f9.pdf",
+      "fetched_at": "2026-12-26T09:47:59.545878+09:00"
     },
     {
       "id": "0c4522883edec883",
@@ -65,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.seiburailway.jp/file.jsp?id=29019",
-      "fetched_at": "2026-12-25T10:00:41.579675+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545885+09:00"
     },
     {
       "id": "8f90083d44b05ac3",
@@ -78,7 +91,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "http://www.k-rhm.jp/news/detail.php?id=357",
-      "fetched_at": "2026-12-25T10:00:41.579678+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545891+09:00"
+    },
+    {
+      "id": "b6eae92c9898a92a",
+      "title": "東海道ルミエールエクスプレス",
+      "date": "2026-12-30",
+      "location": "",
+      "description": "JR東海、JR東海ツアーズは、特別列車「東海道ルミエールエクスプレス」の乗車ツアーを開催。出発日と運転区間は、2026年12月30日（水）発が東京（22:00発）～新大阪（翌6:59着）、2027年1月2日（土）発が新大阪（22:03発）～",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://jr-central.co.jp/news/release/_pdf/000046217.pdf",
+      "fetched_at": "2026-12-26T09:47:59.545902+09:00"
     },
     {
       "id": "40843d711dc73f9b",
@@ -91,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.enoden.co.jp/wp/wp-content/uploads/2026/12/20261218_train_web.pdf",
-      "fetched_at": "2026-12-25T10:00:41.579681+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545909+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -104,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-25T10:00:41.579688+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545916+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -117,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-25T10:00:41.579693+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545922+09:00"
     },
     {
       "id": "ff49bea1e1bbee4e",
@@ -130,7 +156,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keifuku.co.jp/cms/wp-content/uploads/2c2272e5d87ac54eda5805fe3cdd3fa6.pdf",
-      "fetched_at": "2026-12-25T10:00:41.579696+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545928+09:00"
+    },
+    {
+      "id": "4b7dbce23032fdeb",
+      "title": "小田急箱根 強羅駅 グッズ販売・鉄道員体験イベント",
+      "date": "2027-01-09",
+      "location": "強羅駅",
+      "description": "小田急箱根は、100形の引退記念企画第5弾として、「強羅駅グッズ販売会 ～グッズを買って鉄道員体験をしよう！～」を開催。開催日時は、2027年1月9日（土）10:00（グッズ販売は9:45）～15:00。開催場所は、強羅駅1・2番ホーム。オ",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.hakonenavi.jp/_wp/wp-content/uploads/2026/12/c20bd3f81b27e8fed4d695f08ffe13f9.pdf",
+      "fetched_at": "2026-12-26T09:47:59.545940+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -143,7 +182,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-25T10:00:41.579699+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545945+09:00"
     },
     {
       "id": "f663d30b8b66b665",
@@ -156,7 +195,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/gunma_j/20261223_g01.pdf",
-      "fetched_at": "2026-12-25T10:00:41.579701+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545948+09:00"
     },
     {
       "id": "e74afaa249a979b5",
@@ -169,7 +208,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046283.pdf",
-      "fetched_at": "2026-12-25T10:00:41.579704+09:00"
+      "fetched_at": "2026-12-26T09:47:59.545952+09:00"
+    },
+    {
+      "id": "59b096f3773b6bb5",
+      "title": "名鉄 豊明駅 EL120形運転台添乗体験イベント",
+      "date": "2027-01-23",
+      "location": "豊明駅",
+      "description": "名古屋鉄道は、事前申込制企画「EL120形運転台添乗体験in豊明」を開催。開催日は2027年1月23日（土）で、9:20集合～15:10集合の間、計15回開催。開催場所は豊明駅構内。EL120形撮影会、運転台着座体験、ミュージックホーン吹鳴",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.meitetsu.co.jp/plan/event/detail/1289602_8032.html",
+      "fetched_at": "2026-12-26T09:47:59.545955+09:00"
     }
   ]
 }
