@@ -1,72 +1,7 @@
 {
-  "generated_at": "2026-12-26T09:47:59.545957+09:00",
-  "count": 17,
+  "generated_at": "2026-12-27T09:17:39.367813+09:00",
+  "count": 12,
   "events": [
-    {
-      "id": "1a22d96d0e2b10fd",
-      "title": "高松琴平電気鉄道 滝宮駅 駅舎開業100周年記念イベント",
-      "date": "2026-12-26",
-      "location": "滝宮駅",
-      "description": "高松琴平電気鉄道は、「滝宮駅舎開業100周年記念イベント」を開催。開催日時は、2026年12月26日（土）10:00～15:00。開催場所は、滝宮駅、綾川町役場。入場無料。滝宮駅にて、2000形を使用した運転士・車掌体験（小学生以下限定・無",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.kotoden.co.jp/publichtm/kotoden/new/2026/2026takinomiya/index.html",
-      "fetched_at": "2026-12-26T09:47:59.545844+09:00"
-    },
-    {
-      "id": "41ed7e1700ec22a2",
-      "title": "しなの鉄道 小諸駅 115系 本線上運転体験会",
-      "date": "2026-12-26",
-      "location": "小諸駅",
-      "description": "しなの鉄道は、事前申込制イベントとして、115系の運転体験を開催。開催日時は、2026年12月26日（土）、2027年1月23日（土）、2月27日（土）の各日23:00～翌4:30。開催場所は、小諸駅構内。事前講習の後、本線上での115系運",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.shinanorailway.co.jp/news/2026/11/11232.php",
-      "fetched_at": "2026-12-26T09:47:59.545859+09:00"
-    },
-    {
-      "id": "008c7fca30594b10",
-      "title": "山形鉄道 YR888号 ラストラン列車ツアー",
-      "date": "2026-12-26",
-      "location": "",
-      "description": "やまがたアルカディア観光局は、山形鉄道フラワー長井線で「YR888号 ラストラン列車ツアー」を開催。旅行日は、2026年12月26日（土）の日帰り。集合場所（時間）は赤湯駅（11:00）。YR888号による特別臨時列車に乗車。乗車区間は、赤",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://flower-liner.jp/topics/261226/",
-      "fetched_at": "2026-12-26T09:47:59.545866+09:00"
-    },
-    {
-      "id": "8acb6cb68f648cd0",
-      "title": "銚子電気鉄道 てつりょー放送記念乗車券 発売",
-      "date": "2026-12-26",
-      "location": "",
-      "description": "銚子電気鉄道は、TVアニメ「てつりょー！」の放送記念乗車券を発売。発売額は1,570円で、発売開始日時は2026年12月26日（土）9:00。発売箇所は、仲ノ町駅。",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.choshi-dentetsu.jp/news/8325/",
-      "fetched_at": "2026-12-26T09:47:59.545872+09:00"
-    },
-    {
-      "id": "3f9e72041a1c9842",
-      "title": "小田急箱根 100形 車内写真展 第2弾",
-      "date": "2026-12-26",
-      "location": "",
-      "description": "小田急箱根は、100形の引退記念企画第5弾として、車内写真展第2弾「箱根山にささげた日々」を開催。100形104・106・108号の車内窓上に、大橋史明氏の作品34点を展示。掲出期間は、2026年12月26日（土）～2027年5月下旬。",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.hakonenavi.jp/_wp/wp-content/uploads/2026/12/c20bd3f81b27e8fed4d695f08ffe13f9.pdf",
-      "fetched_at": "2026-12-26T09:47:59.545878+09:00"
-    },
     {
       "id": "0c4522883edec883",
       "title": "西武 池袋駅 ナイトステーションツアー",
@@ -78,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.seiburailway.jp/file.jsp?id=29019",
-      "fetched_at": "2026-12-26T09:47:59.545885+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367761+09:00"
     },
     {
       "id": "8f90083d44b05ac3",
@@ -91,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "http://www.k-rhm.jp/news/detail.php?id=357",
-      "fetched_at": "2026-12-26T09:47:59.545891+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367775+09:00"
     },
     {
       "id": "b6eae92c9898a92a",
@@ -104,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046217.pdf",
-      "fetched_at": "2026-12-26T09:47:59.545902+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367779+09:00"
     },
     {
       "id": "40843d711dc73f9b",
@@ -117,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.enoden.co.jp/wp/wp-content/uploads/2026/12/20261218_train_web.pdf",
-      "fetched_at": "2026-12-26T09:47:59.545909+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367783+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -130,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-26T09:47:59.545916+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367787+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -143,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-26T09:47:59.545922+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367790+09:00"
     },
     {
       "id": "ff49bea1e1bbee4e",
@@ -156,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keifuku.co.jp/cms/wp-content/uploads/2c2272e5d87ac54eda5805fe3cdd3fa6.pdf",
-      "fetched_at": "2026-12-26T09:47:59.545928+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367794+09:00"
     },
     {
       "id": "4b7dbce23032fdeb",
@@ -169,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hakonenavi.jp/_wp/wp-content/uploads/2026/12/c20bd3f81b27e8fed4d695f08ffe13f9.pdf",
-      "fetched_at": "2026-12-26T09:47:59.545940+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367801+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -182,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-26T09:47:59.545945+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367805+09:00"
     },
     {
       "id": "f663d30b8b66b665",
@@ -195,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/gunma_j/20261223_g01.pdf",
-      "fetched_at": "2026-12-26T09:47:59.545948+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367807+09:00"
     },
     {
       "id": "e74afaa249a979b5",
@@ -208,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046283.pdf",
-      "fetched_at": "2026-12-26T09:47:59.545952+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367809+09:00"
     },
     {
       "id": "59b096f3773b6bb5",
@@ -221,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.meitetsu.co.jp/plan/event/detail/1289602_8032.html",
-      "fetched_at": "2026-12-26T09:47:59.545955+09:00"
+      "fetched_at": "2026-12-27T09:17:39.367812+09:00"
     }
   ]
 }
