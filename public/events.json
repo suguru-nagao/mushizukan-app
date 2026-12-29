@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-28T09:28:55.571794+09:00",
-  "count": 11,
+  "generated_at": "2026-12-29T12:23:54.568204+09:00",
+  "count": 10,
   "events": [
-    {
-      "id": "8f90083d44b05ac3",
-      "title": "九州鉄道記念館 SL59634号 すす払い 開催",
-      "date": "2026-12-28",
-      "location": "",
-      "description": "九州鉄道記念館は、SL展示車両、59634号のすす払いを開催。開催日時は、、2026年12月28日（月）11:00～。1時間程度実施。子どもを対象に参加者を募集。小学生以下が対象で、低年齢の子どもは要保護者同伴。募集人数は先着10人。入館料",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "http://www.k-rhm.jp/news/detail.php?id=357",
-      "fetched_at": "2026-12-28T09:28:55.571737+09:00"
-    },
     {
       "id": "b6eae92c9898a92a",
       "title": "東海道ルミエールエクスプレス",
@@ -26,7 +13,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046217.pdf",
-      "fetched_at": "2026-12-28T09:28:55.571748+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568155+09:00"
     },
     {
       "id": "40843d711dc73f9b",
@@ -39,7 +26,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.enoden.co.jp/wp/wp-content/uploads/2026/12/20261218_train_web.pdf",
-      "fetched_at": "2026-12-28T09:28:55.571752+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568169+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -52,7 +39,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2026-12-28T09:28:55.571756+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568174+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -65,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2026-12-28T09:28:55.571759+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568178+09:00"
     },
     {
       "id": "ff49bea1e1bbee4e",
@@ -78,7 +65,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keifuku.co.jp/cms/wp-content/uploads/2c2272e5d87ac54eda5805fe3cdd3fa6.pdf",
-      "fetched_at": "2026-12-28T09:28:55.571762+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568181+09:00"
     },
     {
       "id": "4b7dbce23032fdeb",
@@ -91,7 +78,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hakonenavi.jp/_wp/wp-content/uploads/2026/12/c20bd3f81b27e8fed4d695f08ffe13f9.pdf",
-      "fetched_at": "2026-12-28T09:28:55.571765+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568184+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -104,7 +91,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2026-12-28T09:28:55.571783+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568188+09:00"
     },
     {
       "id": "f663d30b8b66b665",
@@ -117,7 +104,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/gunma_j/20261223_g01.pdf",
-      "fetched_at": "2026-12-28T09:28:55.571787+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568195+09:00"
     },
     {
       "id": "e74afaa249a979b5",
@@ -130,7 +117,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046283.pdf",
-      "fetched_at": "2026-12-28T09:28:55.571790+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568199+09:00"
     },
     {
       "id": "59b096f3773b6bb5",
@@ -143,7 +130,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.meitetsu.co.jp/plan/event/detail/1289602_8032.html",
-      "fetched_at": "2026-12-28T09:28:55.571793+09:00"
+      "fetched_at": "2026-12-29T12:23:54.568203+09:00"
     }
   ]
 }
