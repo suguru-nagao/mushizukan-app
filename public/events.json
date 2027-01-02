@@ -1,45 +1,19 @@
 {
-  "generated_at": "2027-01-01T10:46:34.987410+09:00",
-  "count": 11,
+  "generated_at": "2027-01-02T10:47:51.711506+09:00",
+  "count": 15,
   "events": [
     {
-      "id": "40843d711dc73f9b",
-      "title": "江ノ島電鉄 純金製 鉄道・バス2年間乗り放題フリーきっぷ 申込受付",
-      "date": "2027-01-01",
+      "id": "d83ec32e4b6f2e81",
+      "title": "三陸鉄道 第2回 家族でおでかけ半額キャンペーン",
+      "date": "2027-01-04",
       "location": "",
-      "description": "江ノ島電鉄は、「江ノ電 鉄道開業125周年・バス開業100周年記念純金フリーきっぷ」を発売。江ノ島電鉄線鉄道乗り放題、江ノ電バス全線（高速バスなど除く）乗り放題の2種類で、いずれも純金製。2027年4月1日（木）～2029年3月31日（土）",
+      "description": "三陸鉄道は、「第2回家族でおでかけ半額キャンペーン」を開催。開催期間は、2027年1月4日（月）～2027年2月28日（日）。盛駅、釜石駅、宮古駅、久慈駅の各駅窓口にて、大人・子どものペア利用時、乗車運賃を通常の半額で発売。",
       "prefecture": "",
       "city": "",
       "themeId": "train",
       "source": "鉄道コム",
-      "url": "https://www.enoden.co.jp/wp/wp-content/uploads/2026/12/20261218_train_web.pdf",
-      "fetched_at": "2027-01-01T10:46:34.987288+09:00"
-    },
-    {
-      "id": "b1d5c5bb165d3b7b",
-      "title": "富士山麓電気鉄道 初富士おせち列車",
-      "date": "2027-01-01",
-      "location": "",
-      "description": "富士山麓電気鉄道は、「初富士おせち列車」を運転。運転日は、2027年1月1日（金・祝）。運転区間は、河口湖（11:31発）～谷村町～河口湖（13:37着）の往復。乗車には、事前申込が必要。参加費は、大人11,000円、子ども10,000円で",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.fujikyu-railway.jp/event/info.php?no=1257",
-      "fetched_at": "2027-01-01T10:46:34.987297+09:00"
-    },
-    {
-      "id": "f37f4369e37a3fb0",
-      "title": "三陸鉄道 久慈駅発着 初日の出号",
-      "date": "2027-01-01",
-      "location": "久慈駅",
-      "description": "三陸鉄道は、「初日の出号」を運転。運転日は、2027年1月1日（金・祝）。運転区間は、久慈（6:06発）～野田玉川～普代～久慈（10:50着）。お座敷車両を使用。乗車には、旅行商品の申込が必要。旅行代金は大人7,000円、子ども5,000円",
-      "prefecture": "",
-      "city": "",
-      "themeId": "train",
-      "source": "鉄道コム",
-      "url": "https://www.sanrikutetsudou.com/2026/11/24/%e5%88%9d%e6%97%a5%e3%81%ae%e5%87%ba%e5%8f%b7%e3%80%80%e9%81%8b%e8%a1%8c%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-      "fetched_at": "2027-01-01T10:46:34.987302+09:00"
+      "url": "https://www.sanrikutetsudou.com/2026/11/10/kazokudeodekakevol-2/",
+      "fetched_at": "2027-01-02T10:47:51.711450+09:00"
     },
     {
       "id": "e8addbad17036f76",
@@ -52,7 +26,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.city.sapporo.jp/st/s107/241634.html",
-      "fetched_at": "2027-01-01T10:46:34.987306+09:00"
+      "fetched_at": "2027-01-02T10:47:51.711460+09:00"
+    },
+    {
+      "id": "4e39f4405c949ac1",
+      "title": "京都鉄道博物館 とっとりサンド列車 特別展示",
+      "date": "2027-01-07",
+      "location": "京都鉄道博物館",
+      "description": "京都鉄道博物館は、キハ47形「とっとりサンド列車」の特別展示を実施。展示期間は、2027年1月7日（木）～11日（月・祝）。展示場所は、7日、8日（金）が梅小路運転区屋外留置線（京都鉄道博物館扇形車庫エリアから見学可）、9日（土）～11日が",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://prtimes.jp/main/html/rd/p/000002528.000095753.html",
+      "fetched_at": "2027-01-02T10:47:51.711464+09:00"
     },
     {
       "id": "96b3696a8a76274b",
@@ -65,7 +52,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/ueno_j/20261217_u01.pdf",
-      "fetched_at": "2027-01-01T10:46:34.987309+09:00"
+      "fetched_at": "2027-01-02T10:47:51.711467+09:00"
     },
     {
       "id": "ff49bea1e1bbee4e",
@@ -78,7 +65,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.keifuku.co.jp/cms/wp-content/uploads/2c2272e5d87ac54eda5805fe3cdd3fa6.pdf",
-      "fetched_at": "2027-01-01T10:46:34.987312+09:00"
+      "fetched_at": "2027-01-02T10:47:51.711470+09:00"
+    },
+    {
+      "id": "3737c6a3b99fb636",
+      "title": "500系 リバイバルのぞみ 最後の新大阪発着ツアー",
+      "date": "2027-01-08",
+      "location": "",
+      "description": "日本旅行は、事前申込制ツアー「500系『リバイバルのぞみ』最後の新大阪発着 往復無待避運行 団体臨時列車 博多～新大阪往復乗車」を開催。旅行日は、2027年1月8日（金）。500系による団体臨時列車に乗車。運転区間は、博多（9:58頃発）～",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.nta.co.jp/jrodekakenet/plan/202701_nozomirt/",
+      "fetched_at": "2027-01-02T10:47:51.711473+09:00"
+    },
+    {
+      "id": "6395f1fff4fb189d",
+      "title": "JR九州・くま川鉄道など いま行こうくまもとエキタグスタンプラリー",
+      "date": "2027-01-08",
+      "location": "熊本県",
+      "description": "熊本県観光連盟、くま川鉄道、JR九州鹿児島支社は、「いま行こう、くまもと エキタグスタンプラリー」を開催。開催期間は、2027年1月8日（金）から当面の間。スマートフォンアプリ「エキタグ」によるデジタルスタンプラリー。対象スポットは、JR九",
+      "prefecture": "熊本県",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://kumagawa-rail.com/2026/12/25/5100/",
+      "fetched_at": "2027-01-02T10:47:51.711476+09:00"
     },
     {
       "id": "4b7dbce23032fdeb",
@@ -91,7 +104,33 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.hakonenavi.jp/_wp/wp-content/uploads/2026/12/c20bd3f81b27e8fed4d695f08ffe13f9.pdf",
-      "fetched_at": "2027-01-01T10:46:34.987315+09:00"
+      "fetched_at": "2027-01-02T10:47:51.711484+09:00"
+    },
+    {
+      "id": "ad5b7fdb20ac1e44",
+      "title": "新津鉄道資料館 鉄道用語書き初め 展覧会",
+      "date": "2027-01-09",
+      "location": "",
+      "description": "新津鉄道資料館は、鉄道用語をテーマとした書き初め作品の展覧会を開催。展示期間は、2027年1月9日（土）～2月1日（月）。展示会場は、新津鉄道資料館企画展示室、 多目的スペースなど。作品は事前募集。課題語句は、共通課題の小学校低学年以下が「",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "http://www.ncnrm.com/event/kakizome2027/",
+      "fetched_at": "2027-01-02T10:47:51.711488+09:00"
+    },
+    {
+      "id": "ee9ecc332cb72ea4",
+      "title": "テレビ大阪 鉄道博2027 開催",
+      "date": "2027-01-09",
+      "location": "",
+      "description": "テレビ大阪は、「鉄道博2027」を開催。開催日時は、2027年1月9日（土）～11日（月・祝）の各日10:00～17:00。開催場所は、アジア太平洋トレードセンター 大阪南港ATCギャラリー。入場料は、大人1,200円、子ども（3歳～小学生",
+      "prefecture": "",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://www.tv-osaka.co.jp/tetsudou2027/",
+      "fetched_at": "2027-01-02T10:47:51.711491+09:00"
     },
     {
       "id": "ea8ac47a5b001701",
@@ -104,7 +143,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://cdn.jrwmaasportalapp.com/image/message/2026/12/T5_tokubetsukanran.pdf",
-      "fetched_at": "2027-01-01T10:46:34.987397+09:00"
+      "fetched_at": "2027-01-02T10:47:51.711494+09:00"
     },
     {
       "id": "f663d30b8b66b665",
@@ -117,7 +156,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.jreast.co.jp/press/2026/gunma_j/20261223_g01.pdf",
-      "fetched_at": "2027-01-01T10:46:34.987401+09:00"
+      "fetched_at": "2027-01-02T10:47:51.711497+09:00"
     },
     {
       "id": "e74afaa249a979b5",
@@ -130,7 +169,7 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://jr-central.co.jp/news/release/_pdf/000046283.pdf",
-      "fetched_at": "2027-01-01T10:46:34.987405+09:00"
+      "fetched_at": "2027-01-02T10:47:51.711499+09:00"
     },
     {
       "id": "59b096f3773b6bb5",
@@ -143,7 +182,20 @@
       "themeId": "train",
       "source": "鉄道コム",
       "url": "https://www.meitetsu.co.jp/plan/event/detail/1289602_8032.html",
-      "fetched_at": "2027-01-01T10:46:34.987408+09:00"
+      "fetched_at": "2027-01-02T10:47:51.711502+09:00"
+    },
+    {
+      "id": "537883ed797374f4",
+      "title": "西武新宿線 連続立体交差事業 現場見学イベント",
+      "date": "2027-01-27",
+      "location": "東京都",
+      "description": "東京都道路整備保全公社は、事前申込制イベント「西武鉄道新宿線（中井駅～野方駅間）連続立体交差事業 現場見学ツアー」を開催。開催日時は、2027年1月27日（水）13:30～16:00。西武新宿線新井薬師前駅周辺の連続立体交差事業工事現場を見",
+      "prefecture": "東京都",
+      "city": "",
+      "themeId": "train",
+      "source": "鉄道コム",
+      "url": "https://linktr.ee/TR_tmpc",
+      "fetched_at": "2027-01-02T10:47:51.711504+09:00"
     }
   ]
 }
